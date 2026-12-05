@@ -17,7 +17,13 @@
 
 ## Current phase
 
-Phase 00A covers workspace organization, repository initialization, and minimal
-project documentation only. Do not initialize an application, install
-frameworks or dependencies, design the Sudoku engine, implement animations,
-choose a final visual identity, or write educational content during this phase.
+Phases 00A and 00B are complete. Phase 00B established creative direction,
+project vision, educational philosophy, and the roadmap through documentation
+only. Phase 01 has not started; wait for its explicit task before proceeding.
+Consult `docs/ROADMAP.md` for phase boundaries and exit criteria.
+
+Use `docs/DECISIONS.md` to distinguish confirmed decisions, working assumptions,
+provisional curriculum proposals, creative ideas, open questions, and deferred
+implementation decisions. Do not promote proposals to requirements without
+author approval and recorded rationale. In particular, the rock-garden idea,
+chapter sequence, publication language, and technology stack remain undecided.
