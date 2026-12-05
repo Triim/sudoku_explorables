@@ -20,8 +20,8 @@ rationale under [DECISIONS.md](DECISIONS.md).
 ## Phase 00B — Creative Direction & Project Vision
 
 **Status:** completed with the Phase 00B documentation commit and push.
-Completion does not approve the provisional curriculum or authorize Phase 01
-execution. The exit criteria below define what was checked.
+Completion did not approve the provisional curriculum. Phase 01 was subsequently
+authorized by its own brief; the criteria below describe the 00B verification.
 
 - **Objective:** establish the author's conceptual, educational, and artistic
   direction while preserving room for exploration.
@@ -35,19 +35,23 @@ execution. The exit criteria below define what was checked.
   redundancy, and premature commitments have been reviewed; documentation is
   committed and pushed without Yahtzee changes or application implementation.
 
-## Phase 01 — Learning Architecture
+## Phase 01 — Learning Architecture & Narrative Design
 
-**Status:** not started.
+**Status:** completed as a documented proposal with the Phase 01 commit and push.
+Author review of scope and execution choices remains open; completion is not
+approval of P01–P06 or permission to begin Phase 02.
 
 - **Objective:** turn the perceptual theme into a coherent learning journey.
-- **Deliverables:** reader/prerequisite definition, learning outcomes and their
-  dependencies, revised scope and sequence, a map of exploration versus guided
-  demonstration and independent application, and an example/source research plan.
+- **Deliverables:** LEARNING_ARCHITECTURE, NARRATIVE_ARCHITECTURE, TECHNIQUE_MAP,
+  EXAMPLE_REQUIREMENTS, eight chapter storyboards and index, the EX-P04 verification
+  record, and updated research/decision documentation.
 - **Dependencies:** completed 00B and authorization to start this phase.
-- **Exit criteria:** every retained topic has an educational purpose; order and
-  omissions have rationale; major misconceptions and evidence needs are visible;
-  the author has reviewed the proposed learning structure. No complete chapter
-  scripts or final visual designs are required to pass this phase.
+- **Exit criteria:** every included technique has an educational purpose;
+  outcomes connect to independent actions; the reader journey and detailed beats
+  are coherent; claims are sourced and concrete grids verified; scope tiers and
+  artistic opportunities are explicit; unresolved author choices are documented.
+  The Phase 01 brief defines delivery as a reviewable proposal, not final author
+  approval of the curriculum. No final scripts or visual specifications are required.
 
 ## Phase 02 — Visual Experiments
 
@@ -144,5 +148,7 @@ choices and whether they should survive the prototype.
 
 Later evidence may reopen learning, visual, or technical decisions. Record the
 reason and affected scope instead of treating these phases as irreversible.
-There are no speculative calendar estimates. At the end of 00B, stop and hand
-over the documented questions for Phase 01.
+There are no speculative calendar estimates. Phase 01 stops with its documented
+proposal and author-review questions. Phase 02 has not started. Before a visual
+experiment uses a concrete state, validate it under EXAMPLE_REQUIREMENTS;
+explicit conditional schemas remain distinct from real-puzzle fixtures.

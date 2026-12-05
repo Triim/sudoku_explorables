@@ -50,8 +50,10 @@ clearly? Does the example communicate uniqueness without implying that every
 **Evidence boundary:** the general minimum is supported by
 [M1](REFERENCES.md#mathematical-source-checked-in-phase-00b). A particular
 comparison illustrates the result; it cannot substitute for the exhaustive
-argument ruling out every uniquely solvable standard 16-clue puzzle. No
-example has yet been selected or computationally validated for this project.
+argument ruling out every uniquely solvable standard 16-clue puzzle. The
+supplied example was independently checked during Phase 01; see
+[EX-P04](examples/EX-P04_VERIFICATION.md). This validates a specimen, not its
+final narrative placement or an implemented interaction.
 
 ## I05 — Return to an earlier puzzle
 
@@ -71,3 +73,22 @@ identified in Phase 01 or 02. Record the question, evidence, and outcome; keep,
 revise, or discard it without treating sunk effort as a reason for inclusion.
 An experiment does not itself approve a project-level decision. Update
 [DECISIONS.md](DECISIONS.md) when the author approves such a change.
+
+
+## Phase 01 opportunities for later visual experiments
+
+These are candidate places to investigate usefulness, not approved locations,
+animations, or recurrence. Beat details are in the [storyboards](chapters/README.md).
+
+| Idea | Relevant question from the storyboard | What Phase 02 could compare |
+| --- | --- | --- |
+| I01 — Rock garden | No beat is assigned. | Whether the metaphor contributes a specific insight once a narrative need is identified; omission remains a valid outcome. |
+| I02 — Candidates recede | NS-B01, GR-B03, GE-B01/B03: what information is irrelevant to the current inference? | A filtered view versus full context; whether hidden marks are mistaken for logically eliminated candidates. |
+| I03 — Geometry or graph | GE-B02/B03 and LC-B03/B05: does another representation reveal the relation? | Correspondence, orientation, and premise visibility; keep mathematical state fixed during a representation change. |
+| I04 — 17-clue comparison | PR-B04/B05: what distinguishes a valid completion from a unique one? | Which verified witnesses make ambiguity comprehensible without overwhelming the reader or implying a visual proof of the minimum theorem. |
+| I05 — Return | WH-B02/B04: does familiarity reveal a changed way of seeing? | A purposeful return versus a fresh transfer example; distinguish remembered answers from reasoning. |
+
+Additional opportunities include typographic treatment of the optional grid
+count (PR-D03), detail/context changes at BS-B01, contrasting case views at
+PW-B02, and a quieter finish at WH-B04. No new visual metaphor is made binding.
+No Phase 02 visual experiment has been produced in Phase 01.

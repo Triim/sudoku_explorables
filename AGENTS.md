@@ -17,10 +17,16 @@
 
 ## Current phase
 
-Phases 00A and 00B are complete. Phase 00B established creative direction,
-project vision, educational philosophy, and the roadmap through documentation
-only. Phase 01 has not started; wait for its explicit task before proceeding.
-Consult `docs/ROADMAP.md` for phase boundaries and exit criteria.
+Phases 00A, 00B, and 01 are complete. Phase 01 delivered a learning and narrative
+proposal, storyboards, research, and a verified mathematical specimen. Its
+proposals are not a finalized curriculum. Phase 02 has not started; wait for its
+explicit task before proceeding. Consult `docs/ROADMAP.md` for phase boundaries.
+
+`docs/NARRATIVE_ARCHITECTURE.md` and `docs/chapters/` own the current narrative
+proposal; the 00B outline in PROJECT_VISION.md is retained as context. Preserve
+chapter/beat/example IDs across revisions. Validate any concrete puzzle state
+before use according to EXAMPLE_REQUIREMENTS.md; do not treat a schematic
+candidate pattern as a verified real puzzle.
 
 Use `docs/DECISIONS.md` to distinguish confirmed decisions, working assumptions,
 provisional curriculum proposals, creative ideas, open questions, and deferred

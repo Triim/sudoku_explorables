@@ -98,16 +98,125 @@ selection. Checked for planning; the computation was not reproduced.
 Illustration and example-validation boundaries are recorded under
 [I04](CREATIVE_IDEAS.md#i04--explore-the-17-clue-boundary).
 
+## Phase 01 research register
+
+Consulted 2026-12-05. Bibliographic dates below are source dates, not a claim
+that a page was updated this year. Technique pages are their authors' own
+explanations; no reader comments are used as mathematical authority. Statements
+about educational sequencing are our proposals, not findings of these sources.
+
+### Historical claims and their limits
+
+<a id="h1"></a>
+**H1 — Nikoli Co., Ltd., “Sudoku,” undated official page, Rules and History.**
+[Source](https://www.nikoli.co.jp/en/puzzles/sudoku/).
+Nikoli reports introducing Number Place to Japanese readers in 1984, shortening
+its Japanese name, and adopting symmetrical clue arrangements in 1986.
+This supports an editorial convention, not a Sudoku validity rule. The page
+also gives the ordinary rules and notes that calculation is unnecessary.
+Do not infer a garden origin, symmetric solution digits, or current circulation
+figures from this historical account.
+
+<a id="h2"></a>
+**H2 — Will Shortz, introduction to *Will Shortz Presents Sudoku and a Snack*,
+“How It All Began,” excerpt copyright 2006, Macmillan/St. Martin's Griffin.**
+[Publisher's excerpt](https://us.macmillan.com/books/9781250062192/willshortzpresentssudokuandasnack/).
+Shortz identifies the May 1979 Dell *Pencil Puzzles and Word Games* appearance
+of Number Place and explains his attribution to Howard Garns from contributor
+lists. The puzzle was unsigned: describe Garns as the credited or generally
+accepted creator, rather than inventing a surviving signed original.
+We read the published account, not original Dell issues. The excerpt also
+connects a retired New Zealand judge's interest to the November 2004 Times
+publication; it is not evidence that the Times invented Sudoku.
+
+<a id="h3"></a>
+**H3 — News UK, “History The Times,” entry dated 12 November 2004.**
+[Publisher's timeline](https://www.news.co.uk/our-history/history-the-times/).
+Records the first Su Doku in that newspaper. This is a specific publication
+milestone, not a claim to the world's first newspaper Sudoku.
+
+<a id="h4"></a>
+**H4 — TIME, “Wayne Gould,” The 2006 TIME 100.**
+[Profile](https://time.com/collections/the-2006-time-100/7376371/wayne-gould/).
+Identifies Gould's role in supplying puzzles and persuading the London Times
+to publish them in November 2004. Use this contemporary report for the named
+international-popularization link, without presenting one person or one country
+as the entire history.
+
+**Historical treatment:** a concise US → Japanese editorial development →
+international circulation thread is recommended. Avoid ancient-origin claims,
+unverified exact dates for the name's abbreviation, and any inference that
+symmetrical clue placement is mathematically required. A new historical claim
+or reproduced magazine image needs its own source and permissions check.
+
+### Mathematical and educational sources
+
+<a id="m2"></a>
+**M2 — Bertram Felgenhauer and Frazer Jarvis, “Enumerating possible Sudoku grids,”
+20 June 2005.** [Paper](https://www.afjarvis.org.uk/sudoku/sudoku.pdf);
+[authors' enumeration page, 27 June 2005](https://www.afjarvis.org.uk/sudoku/bertram.html).
+The total is **6,670,903,752,021,072,936,960** completed standard 9×9 grids.
+It counts fully labeled grids in fixed positions, not equivalence classes under
+symmetries and not the number of clue puzzles. Their page supplies programs,
+data, and an independent computation. We checked the result and convention,
+not reran the enumeration. Its size is an optional moment of wonder, not a
+required combinatorics lesson.
+
+**M1 — Minimum clues:** retain the primary paper and scope in the
+[Phase 00B record](#mathematical-source-checked-in-phase-00b). Rechecked for
+Phase 01. The supplied specimen was separately checked; its data and methods
+are in [EX-P04 verification](examples/EX-P04_VERIFICATION.md).
+A universal minimum theorem and a verified individual example are different
+evidence. Clue count is not adopted as a difficulty scale.
+
+<a id="e1"></a>
+**E1 — Jay McTighe and Grant Wiggins, *Understanding by Design Framework*,
+ASCD white paper, 2012.**
+[Official PDF](https://files.ascd.org/staticfiles/ascd/pdf/siteASCD/publications/UbD_WhitePaper0312.pdf).
+Supports planning from desired understanding through evidence to experiences,
+with independent application and transfer as indicators. Our outcomes,
+chapter order, and proposed evidence tasks are original project design, not
+a validated intervention or a prescribed UbD course template.
+
+### Solving-technique sources
+
+Bernhard Hobiger's HoDoKu documentation carries copyright 2008–2012. Andrew
+Stuart's SudokuWiki articles are live author-maintained references; no original
+publication date is asserted where the page does not clearly supply one.
+We use definitions and reasoning, not copied puzzle images or examples.
+
+| ID | Bibliographic entry and checked subject |
+| --- | --- |
+| <a id="s0"></a>S0 | Bernhard Hobiger, HoDoKu, [Introduction](https://hodoku.sourceforge.net/en/tech_intro.php): units/houses, coordinates, candidates, and peers. |
+| <a id="s1"></a>S1 | Hobiger, [Singles](https://hodoku.sourceforge.net/en/tech_singles.php): cell-based and digit-location-based placement. |
+| <a id="s2"></a>S2 | Hobiger, [Intersections](https://hodoku.sourceforge.net/en/tech_intersections.php): pointing versus claiming direction. |
+| <a id="s3"></a>S3 | Hobiger, [Naked Subsets](https://hodoku.sourceforge.net/en/tech_naked.php): pair/triple/quad conditions; triples need not have identical lists. |
+| <a id="s4"></a>S4 | Hobiger, [Hidden Subsets](https://hodoku.sourceforge.net/en/tech_hidden.php): digit-to-cell confinement and removal of other candidates. |
+| <a id="s5"></a>S5 | Hobiger, [Fish: General Explanation](https://hodoku.sourceforge.net/en/tech_fishg.php): base/cover logic and sizes, including Jellyfish. The separate basic-fish page was unavailable during research; it is not relied on. |
+| <a id="s6"></a>S6 | Andrew Stuart, SudokuWiki, [X-Wing](https://www.sudokuwiki.org/X_Wing_Strategy) and [Swordfish](https://www.sudokuwiki.org/Sword_Fish_Strategy): standard orientations and sparse fish. |
+| <a id="s7"></a>S7 | Hobiger, [Wings](https://hodoku.sourceforge.net/en/tech_wings.php): XY-Wing, XYZ-Wing, and the relationship of W-Wing to chains. |
+| <a id="s8"></a>S8 | Stuart, [XYZ-Wing](https://www.sudokuwiki.org/XYZ_Wing): additional pivot possibility and restricted eliminations. |
+| <a id="s9"></a>S9 | Hobiger, [Chains and Loops](https://hodoku.sourceforge.net/en/tech_chains.php): implication direction, elementary strong/weak links, alternating chains, and more advanced variants. |
+| <a id="s10"></a>S10 | Hobiger, [Coloring](https://hodoku.sourceforge.net/en/tech_col.php): conjugate pairs, simple trap/wrap, and separate components. |
+| <a id="s11"></a>S11 | Stuart, [Alternating Inference Chains](https://www.sudokuwiki.org/Alternating_Inference_Chains): composing between-cell and within-cell inferences. Its broader loop discussion is not all included in our scope. |
+
+**Terminology discipline:** “unit” and “house” are synonyms here. A strong
+inference means at least one endpoint is true; the elementary conjugate/bivalue
+pairs also exclude both being true. Do not extrapolate the shorthand “a strong
+link can be used weakly” beyond pairs with that mutual-exclusion property.
+Difficulty labels and technique taxonomies in software are not universal
+pedagogical prerequisites. These qualifications are reflected in TECHNIQUE_MAP.
+
 ## Research still required
 
-| Topic | Evidence needed before reader-facing use |
-| --- | --- |
-| Modern Sudoku history and international development | Primary publication records and reliable histories distinguishing invention, naming, editorial conventions, and popularization. Japan's contribution to visual composition needs specific evidence, not inference from this project's art direction. |
-| Rules, symbols, and transformations | Reliable rule definitions and verification that each proposed transformation preserves the stated constraints; do not conflate equivalent solutions with identical puzzles. |
-| Number of completed grids | Original enumeration and clear counting conventions, especially whether symmetrically equivalent grids are distinguished. No numerical total is asserted here. |
-| A concrete 17-clue example | Traceable puzzle provenance, reproducible uniqueness check, and validated comparison states if I04 is pursued. |
-| Solving techniques and logical chains | Reliable definitions, explicit premises, independently checkable eliminations, and consistent terminology for the selected curriculum. |
-| Constraint satisfaction, graph coloring, combinatorics, complexity | Primary mathematical sources and a clear distinction between fixed-size puzzles and generalized problem families. |
-
-This queue identifies future research; it does not approve every topic for
-inclusion or begin Phase 01.
+- Select and validate concrete teaching/practice states beyond EX-P04; confirm
+  every candidate omission and claimed stall. Source diagrams are not automatically
+  licensed, valid project fixtures, or pedagogically suitable.
+- Obtain author review of scope, title/subtitle wording, publication language,
+  access requirements, and depth of the final links chapter.
+- If extended history is retained, inspect primary publication artifacts rather
+  than expanding the brief history from unsourced retellings.
+- For optional Latin-square, graph, complexity, or automated-solving material,
+  obtain appropriate original mathematical sources before making new claims.
+- Verify any visual representation against the exact mathematical state during
+  later production; the present checks do not validate an unbuilt interaction.

@@ -40,9 +40,13 @@ the other's absence.
 educational review questions. [ART_DIRECTION.md](ART_DIRECTION.md) describes
 the visual and cultural direction without specifying a final design.
 
-## Working narrative outline — provisional in its entirety
+## Phase 00B starting outline — retained for context
 
-This is the author's starting proposal for Phase 01, not an approved sequence,
+The developed Phase 01 proposal is now owned by
+[NARRATIVE_ARCHITECTURE.md](NARRATIVE_ARCHITECTURE.md) and its linked storyboards.
+The table below preserves the original brief, not a second current syllabus.
+
+This was the author’s starting proposal for Phase 01, not an approved sequence,
 fixed chapter count, or promise to teach every listed technique. Japanese titles
 and English subtitles below are working editorial pairings, not certified
 literal translations. Some titles are ordinary words, not aesthetic doctrines.
@@ -71,16 +75,17 @@ A possible point of wonder is a standard 9×9 puzzle with 17 clues and 64 empty
 cells that nevertheless has exactly one solution. The minimum-clue result has
 a primary source, recorded as [M1](REFERENCES.md#mathematical-source-checked-in-phase-00b).
 The existence of such puzzles does not mean every selection of 17 clues is
-unique. Choosing and validating an actual example belongs to a later phase.
+unique. Phase 01 independently verified the supplied specimen; see
+[EX-P04](examples/EX-P04_VERIFICATION.md). Its narrative placement remains a proposal.
 
 The remaining historical and mathematical claims need source work before they
 become reader-facing content; see the
 [research queue](REFERENCES.md#research-still-required).
 
-## What Phase 01 must resolve
+## Phase 01 handoff
 
-Determine the learning outcomes, prerequisites, scope, and order that best
-serve this perceptual journey. Decide how much prologue is useful, which
-advanced ideas earn their place, and where independent application belongs.
-Use the outline as material to test, shorten, reorder, or replace with recorded
-rationale. No complete chapter scripts are established here.
+Learning outcomes, prerequisites, evidence, scope, and sequence now have
+reviewable proposals in [LEARNING_ARCHITECTURE.md](LEARNING_ARCHITECTURE.md)
+and [NARRATIVE_ARCHITECTURE.md](NARRATIVE_ARCHITECTURE.md). These elaborate the
+vision without finalizing the curriculum. Remaining author decisions are
+recorded in [DECISIONS.md](DECISIONS.md); chapter storyboards are not final prose.

@@ -1,8 +1,8 @@
 # Decisions and unresolved choices
 
-Purpose: be the authoritative record of decision status. Recorded 2026-12-05
-for Phase 00B. “Confirmed” below means explicitly established in the author's
-Phase 00A or 00B brief, not that every elaboration in these documents has
+Purpose: be the authoritative record of decision status. Updated 2026-12-05
+through Phase 01. “Confirmed” means explicitly established in the author’s
+phase briefs, not that every elaboration in these documents has
 received separate approval.
 
 ## Status rules
@@ -24,7 +24,8 @@ Record author approval and rationale before changing its status.
 | D05 | Japanese-character chapter titles accompanied by meaningful English subtitles. Phase 00B. | Establish the requested chapter-title convention; exact words remain provisional. |
 | D06 | Mathematical correctness and artistic quality have equal high priority. Phase 00A/00B. | The work should be intellectually satisfying and visually distinctive. |
 | D07 | Exploration, delayed terminology, explained deductions, and independent application; all mathematical examples verifiable. Phase 00B. | Interactions should develop understanding rather than merely advance animation. |
-| D08 | Work in explicit phases; Phase 00B produces documentation only. Phase 00A/00B. | Direction should precede implementation without prematurely narrowing the work. |
+| D08 | Work in explicit phases; 00B and 01 are documentation/research phases. Phase 00A/00B/01. | Direction and educational evidence precede implementation. |
+| D09 | Use backward-design logic, independently verify included grids, create stable chapter/beat IDs, and keep author-level choices open. Phase 01 brief. | Make the proposed journey and its evidence reviewable without building an engine or fixing application architecture. |
 
 ## Working assumptions introduced in this documentation
 
@@ -37,12 +38,29 @@ Record author approval and rationale before changing its status.
 
 ## Provisional narrative and curriculum proposals
 
-The sole working outline is in [PROJECT_VISION.md](PROJECT_VISION.md).
-Its sequence, chapter names and subtitles, exact technique selection, depth,
-prologue scope, and mathematical extensions remain revisable in Phase 01.
-X-Wing, Swordfish, XY-Wing, and chains express an intended direction of travel,
-not a frozen syllabus. The public-facing title and publication language have
-no selected candidates; both remain open rather than silently defaulted.
+The current recommendation is in [NARRATIVE_ARCHITECTURE.md](NARRATIVE_ARCHITECTURE.md),
+with [chapter storyboards](chapters/README.md). PROJECT_VISION.md retains the
+Phase 00B starting outline as context, not a competing current specification.
+The following recommendations are **not author-approved requirements**:
+
+| ID | Phase 01 recommendation | Rationale and remaining review |
+| --- | --- | --- |
+| P01 | Retain PR → NS → BS → GR → GE → PW → LC → WH with provisional existing titles. | Expands attention before formal implication composition; fish-before-wings is editorial, not a prerequisite. Author may reorder or merge chapters. |
+| P02 | Use independent chosen examples, selective returns, and representation changes. | A single recurring puzzle risks contrived technique coverage. Example selection remains open. |
+| P03 | Orient through symbols/rules and an optional small-grid scaffold; keep extended history, symmetry, and enumeration in optional detours. | Establish curiosity and action before exposition. Author should review prologue length and the role of EX-P04. |
+| P04 | Core: singles, intersections, pairs with a triple generalization, X-Wing/Swordfish, XY-Wing, elementary links/coloring, and a short AIC. | Each adds a distinct way of seeing; exact scope is in TECHNIQUE_MAP.md. XYZ-Wing, wrap, and deeper chain practice remain optional. |
+| P05 | Use recognition, application, explanation, and transfer as distinct evidence levels, with no compulsory gates. | Guided completion alone cannot show independent understanding. Task design is proposed; actual reader evidence is still to be collected. |
+| P06 | Introduce the standard-grid uniqueness comparison with the checked EX-P04 specimen. | It supports a concrete contrast; it does not supply the universal proof or mandate the final scene. |
+
+A05 (working audience assumption, specified in the Phase 01 brief): a curious
+general reader with little or no solving experience, with additional value for
+a reader who knows the basics. A06 (new working proposal): a clearly labeled
+4×4 encounter may help initial orientation; its actual necessity and fixture
+remain to be tested. Neither determines publication age range or reading time.
+A01–A04 remain in force as assumptions, not confirmed implementation decisions.
+
+The public-facing title and publication language have no selected candidates.
+No final layout, motion specification, framework, or curriculum has been approved.
 
 ## Creative ideas
 
@@ -55,9 +73,9 @@ permanent feature.
 
 | Question | Appropriate point to resolve or narrow it |
 | --- | --- |
-| Which reader prerequisites and learning outcomes anchor the journey? | Phase 01. |
-| Which techniques are essential, optional, or beyond scope? How much history and formal mathematics belongs in the main narrative? | Phase 01. |
-| How will exploration, guided reasoning, assistance, and independent application coexist? | Phase 01, tested in Phase 03. |
+| Does the proposed novice profile and U01–U09 outcome set match the intended reader? | Phase 01 author review; later reader evidence. |
+| Approve or revise P01/P03/P04: eight chapters, optional prologue detours, and bounded advanced coverage? | Phase 01 author review before treating this as production scope. |
+| Does P05 offer the desired balance of agency, guidance, and independent application, especially for links/AIC? | Review the storyboards; test in Phase 03. |
 | What language or languages will the work publish in? What title fits it? | Editorial decision; language should inform typography experiments, while the final title can wait for narrative evidence. |
 | Which Japanese title/subtitle pairs are meaningful and linguistically appropriate? | Phase 01 draft review, revisited during the editorial pass. |
 | Which layouts, visual encodings, textures, and transitions serve the learning? | Phase 02 comparisons, then Phase 03 evidence. |
@@ -84,3 +102,10 @@ to make every technical decision at once.
 outline and creative ideas as provisional, and exposed A01–A04 as working
 assumptions. No final title, publication language, visual system, curriculum,
 or technology stack was selected. No post-00B phase is started by this record.
+
+2026-12-05 — Phase 01: created the learning/outcome map, mathematical dependency
+map, proposed narrative architecture, 41 editorial beats, and example-validation
+requirements. Independently checked the supplied 17-clue puzzle and ambiguity
+witnesses. Recorded P01–P06, the brief's A05 audience assumption, and proposed
+A06 scaffold. Delivery is complete; author acceptance of those proposals and
+future fixture selection remain open. No Phase 02 work has started.
