@@ -49,6 +49,7 @@ test('visual alternatives, real interactions, and review captures', async ({page
       if(item.query.includes('single')) {
         await page.getByRole('button',{name:'Show the justified 4 at r5c5'}).click()
         await expect(page.locator('.derived-digit')).toHaveText('4')
+        await expect(page.locator('.grammar-detail h3')).toHaveText('Derived 4')
         await page.getByRole('button',{name:'Undo derived 4'}).click()
       }
       await page.locator('.study-cell').nth(0).click()
@@ -74,6 +75,12 @@ test('visual alternatives, real interactions, and review captures', async ({page
       await page.getByRole('button',{name:'Follow scrolling'}).click()
       await page.locator('[data-beat="0"]').scrollIntoViewIfNeeded()
       await expect(page.locator('.pinned-stage .small-note')).toContainText('the question')
+      if(info.project.name === 'mobile') {
+        await page.getByRole('button',{name:'Expand diagram'}).click()
+        expect((await page.locator('.pinned-stage .study-board').boundingBox())!.width).toBeGreaterThan(250)
+        await capture('narrative-pinned-expanded', 'expanded mobile diagram', false)
+        await page.getByRole('button',{name:'Compact diagram'}).click()
+      }
     }
     if(item.slug === 'discovery') {
       await page.getByRole('button',{name:'Try 3',exact:true}).click()
@@ -116,9 +123,10 @@ test('visual alternatives, real interactions, and review captures', async ({page
   expect(errors).toEqual([])
 })
 
-test('record an uninterrupted transformation', async ({browser, baseURL}, info) => {
+test('record an uninterrupted transformation', async ({browser, baseURL, request}, info) => {
   const dir = process.env.VISUAL_ARTIFACT_DIR || 'artifacts/phase02b'
   await mkdir(dir,{recursive:true})
+  if(baseURL?.startsWith('https:') && process.env.EXPECTED_COMMIT) await expect.poll(async () => (await (await request.get(`review.json?t=${Date.now()}`)).json()).commit, {timeout:60_000}).toBe(process.env.EXPECTED_COMMIT)
   const context = await browser.newContext({baseURL,viewport:info.project.use.viewport, recordVideo:{dir:`${dir}/motion-recordings`,size:info.project.use.viewport ?? undefined}})
   const page = await context.newPage()
   await page.goto('experiments/motion/?variant=geometry')

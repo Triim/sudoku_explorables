@@ -214,3 +214,11 @@
 .motion-context summary { cursor: pointer; min-height: 44px; }
 .motion-context > div { display: grid; grid-template-columns: minmax(0, 350px) 1fr; gap: 2rem; margin-block: 1rem; }
 @media (max-width: 760px) { .motion-context > div { grid-template-columns: 1fr; } }
+.expand-stage { display: none; }
+@media (max-width: 760px) {
+  .expand-stage { display: block; }
+  .narrative-pinned .pinned-stage.expanded-stage { position: static; display: block; }
+  .expanded-stage .study-cell { font-size: 1.1rem; }
+  .expanded-stage .pencil { font-size: .54rem; }
+  .expanded-stage .narrative-figure { margin-bottom: 1rem; }
+}

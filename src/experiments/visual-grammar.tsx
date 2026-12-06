@@ -34,7 +34,7 @@ export default function VisualGrammar() {
     <div className={`grammar-stage grammar-${variant}`}>
       <div className="stage-heading"><p className="kicker">間 / A vocabulary of possibility</p><h2>{variant === 'pencil' ? 'Everything that may be.' : 'An absence with a reason.'}</h2></div>
       <figure><Board grid={grid} selected={selected} onSelect={setSelected} notes={variant === 'pencil'} focusDigit={filter} witnessDigit={digit} placed={placed}/><figcaption>Bold = given · inset outline = selected · tinted band = peer · ring = peer witness{placed ? ' · underlined = derived' : ''}</figcaption></figure>
-      <div className="grammar-detail"><p className="coordinate">{coordinate(selected)}</p><h3>{effective[selected] ? `Given ${effective[selected]}` : `${available.length} surviving ${available.length === 1 ? 'possibility' : 'possibilities'}`}</h3>
+      <div className="grammar-detail"><p className="coordinate">{coordinate(selected)}</p><h3>{effective[selected] ? `${placed && selected === TARGET ? 'Derived' : 'Given'} ${effective[selected]}` : `${available.length} surviving ${available.length === 1 ? 'possibility' : 'possibilities'}`}</h3>
         <p className="candidate-list">{effective[selected] ? `Fixed value: ${effective[selected]}` : `Candidates: ${available.join(' · ')}`}</p>
         <p>Inspect a digit. Its exclusions stay attached to their evidence.</p>
         <div className="digit-strip">{DIGITS.map(d => <button key={d} aria-pressed={digit === d} onClick={() => setDigit(d)} aria-label={`Inspect digit ${d}`}>{d}</button>)}</div>

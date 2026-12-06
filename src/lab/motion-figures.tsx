@@ -41,12 +41,12 @@ export function Geometry({ progress: p, escape = false }: { progress: number, es
   }
   const points = [11,16,61,56].map(i => point(i).join(',')).join(' ')
   return <svg viewBox="0 0 720 580" className="motion-svg" role="img" aria-label={`Conditional X-Wing model for digit 7. Rows 2 and 7 have ${escape ? 'an extra possibility, so the two-column argument fails' : 'only columns 3 and 8 available, reserving both columns'}.`}>
-    <text x="360" y="28" textAnchor="middle" className="svg-label">形 / TWO ROWS OBLIGE TWO COLUMNS</text>
+    <text x="360" y="28" textAnchor="middle" className="svg-label">形 / TWO ROWS REQUIRE TWO COLUMNS</text>
     <g opacity={1 - p * .92}>{Array.from({ length: 10 }, (_, i) => <g key={i}><line x1={135 + i*50} x2={135 + i*50} y1="55" y2="505" stroke="currentColor" strokeOpacity=".3"/><line x1="135" x2="585" y1={55+i*50} y2={55+i*50} stroke="currentColor" strokeOpacity=".3"/></g>)}</g>
     <polygon points={points} fill="none" stroke="currentColor" strokeWidth="1.5" strokeDasharray={escape ? '4 8' : undefined} opacity={p}/>
     {FISH_TARGETS.map(i => <g key={i} opacity={1 - p * .4}><text x={160+i%9*50} y={89+Math.floor(i/9)*50} textAnchor="middle" fontSize="22">7</text>{!escape && <path d={`M${148+i%9*50} ${65+Math.floor(i/9)*50}l24 28`} stroke="currentColor" strokeWidth="2" opacity={p}/>}</g>)}
     {FISH_CORNERS.map(i => { const [x,y] = point(i); return <g key={i}><circle cx={x} cy={y} r={18 + p*13} fill="var(--lab-paper)" stroke="var(--lab-accent)" strokeWidth="2"/><text x={x} y={y+9} textAnchor="middle" fontSize="28">7</text><text x={x} y={y-45} textAnchor="middle" className="svg-label">{coordinate(i)}</text></g> })}
-    {escape && <g><circle cx="460" cy="130" r="18" fill="var(--lab-paper)" stroke="currentColor"/><text x="460" y="138" textAnchor="middle" fontSize="24">7</text><text x="460" y="93" textAnchor="middle" className="svg-label">r2c7 / EXTRA</text></g>}
+    {escape && <g><circle cx="460" cy="130" r="18" fill="var(--lab-paper)" stroke="currentColor"/><text x="460" y="138" textAnchor="middle" fontSize="24">7</text><text x="460" y="65" textAnchor="middle" className="svg-label">r2c7 / EXTRA</text></g>}
     <text x="360" y="552" textAnchor="middle" className="svg-label">{escape ? 'An escape breaks the argument. No elimination follows here.' : 'Neither diagonal is chosen. Both reserve c3 and c8.'}</text>
   </svg>
 }
