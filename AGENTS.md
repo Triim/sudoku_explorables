@@ -19,8 +19,8 @@
 
 Phases 00A, 00B, and 01 are complete. Phase 01 delivered a learning and narrative
 proposal, storyboards, research, and a verified mathematical specimen. Its
-proposals are not a finalized curriculum. Phase 02A establishes the frontend and
-GitHub Pages review deployment. Stop after verifying 02A; do not begin Phase 02B
+proposals are not a finalized curriculum. Phase 02A is complete: the frontend and
+GitHub Pages review deployment are browser-verified. Do not begin Phase 02B
 without its explicit task. Consult `docs/ROADMAP.md` for phase boundaries.
 
 `docs/NARRATIVE_ARCHITECTURE.md` and `docs/chapters/` own the current narrative

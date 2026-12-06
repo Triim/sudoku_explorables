@@ -6,17 +6,55 @@ No chapter or proposed final visual identity is ready for review in this phase.
 
 ## Verification state
 
-Local checks have passed: strict TypeScript, ESLint, seven Vitest tests, Vite
-production build, and desktop/mobile Chromium interactions. The initial local
-browser run recorded no console, page, or asset errors. The final deployed
-verification will be recorded after the matching Actions run completes.
+**Completed.** The implementation commit is
+`a39052e10d74bdbed4e3ac35c451f875322d804b`. Its
+[main Actions run](https://github.com/Triim/sudoku_explorables/actions/runs/47632836437)
+passed checks, static site generation, Pages deployment, and live browser tests.
+The completion commit adds review evidence and deployment-verification refinements;
+it does not change the rendered application. The current deployed source commit
+is recorded in [review.json](https://triim.github.io/sudoku_explorables/review.json).
 
-The source commit is available from the deployed
-[review metadata](https://triim.github.io/sudoku_explorables/review.json).
-The corresponding Actions run retains actual screenshots in an artifact named
-`browser-review-<workflow-commit>`. Local live screenshots belong in ignored
-`artifacts/phase02a/`; local-server evidence uses `artifacts/phase02a-local/`.
-Do not treat these two sets as interchangeable.
+| Verification | Result |
+| --- | --- |
+| Strict TypeScript, ESLint, production build | Passed locally and on GitHub Actions / Node 24. |
+| Vitest | 7 passed: fixed clues, input bounds, 20 peers, row/column/box conflicts, clearing, and fixture compatibility. |
+| Live Chromium at 1440×900 and 390×844 | 4 passed: two interaction/layout checks and two internal-file checks. |
+| Interaction | Selection, keyboard movement, digit buttons, immutable clues, conflicts, clear, reset. |
+| Navigation/assets | Index and direct experiment reload work; no console/page/request/asset errors. |
+| Internal paths | Documentation, source, package, environment, and Git paths return 404. |
+| Visual inspection | Actual index/grid screenshots opened at both widths; readable cells and labels, no horizontal overflow. Mobile controls flow below the grid and require vertical scrolling. |
+| Privacy/isolation | GitHub private; public Pages needs no login; Yahtzee HEAD/status/diffs match the pre-phase baseline. No external hosting project changes. |
+
+Permanent screenshots from the actual public main site, with viewport/commit
+metadata beside them:
+
+- [Desktop grid](phase02a/desktop-grid.png) and [desktop index](phase02a/desktop-index.png).
+- [Mobile grid](phase02a/mobile-grid.png) and [mobile index](phase02a/mobile-index.png).
+- [Desktop source/viewport record](phase02a/desktop-review.json) and
+  [mobile source/viewport record](phase02a/mobile-review.json).
+
+These full-page captures use browser viewports 1440×900 and 390×844; image height
+can exceed viewport height. Exact viewport PNGs also exist in the Actions artifact
+and local ignored `artifacts/phase02a/`. Local-server evidence is separately stored
+under `artifacts/phase02a-local/` and is not substituted for deployed evidence.
+The final completion commit is independently checked by its own Actions run;
+its screenshot artifact is named `browser-review-<workflow-commit>`.
+
+## Independent preview verification
+
+A temporary `preview/bootstrap-smoke` branch with its own commit
+`3ebb4f219898151ccb3e97c7c87904f815ff7648` passed its
+[Pages workflow](https://github.com/Triim/sudoku_explorables/actions/runs/47633369436).
+All four browser checks also passed against its separate public path, while
+main remained at the stable root. Local branch evidence is in ignored
+`artifacts/phase02a-branch/`. The temporary branch is retired with phase completion;
+its URL is intentionally removed by the completion deployment.
+
+The first same-SHA attempt reused the already-published main deployment despite
+a different uploaded artifact. This was caught by actual branch-URL verification.
+The deployment guide therefore requires a distinct preview commit and a new main
+commit when retiring published previews. CI now checks the triggering preview URL
+in addition to main, and allows its 60-second metadata wait within the test timeout.
 
 ## Known boundaries
 

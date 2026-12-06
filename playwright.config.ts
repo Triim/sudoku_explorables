@@ -5,9 +5,12 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: 0,
+  timeout: 90_000,
   reporter: 'list',
   use: {
-    baseURL: process.env.PREVIEW_URL || 'http://127.0.0.1:4173/sudoku_explorables/',
+    baseURL: process.env.PREVIEW_URL || (process.env.PREVIEW_BRANCH
+      ? `https://triim.github.io/sudoku_explorables/previews/${process.env.PREVIEW_BRANCH.slice('preview/'.length)}/`
+      : 'http://127.0.0.1:4173/sudoku_explorables/'),
     browserName: 'chromium',
     trace: 'retain-on-failure',
   },

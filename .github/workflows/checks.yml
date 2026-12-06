@@ -77,11 +77,18 @@ jobs:
         env:
           PREVIEW_URL: ${{ needs.deploy.outputs.url }}
           EXPECTED_COMMIT: ${{ needs.site.outputs.commit }}
+      - name: Verify the triggering preview branch
+        if: startsWith(github.ref, 'refs/heads/preview/')
+        run: npm run test:browser
+        env:
+          PREVIEW_BRANCH: ${{ github.ref_name }}
+          EXPECTED_COMMIT: ${{ github.sha }}
+          ARTIFACT_DIR: artifacts/phase02a-branch
       - name: Save review screenshots
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: browser-review-${{ github.sha }}
           path: |
-            artifacts/phase02a
+            artifacts
             test-results

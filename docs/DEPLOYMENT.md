@@ -28,7 +28,8 @@ service is introduced. PR events cannot publish.
 The publication job always checks out `main` for the stable root. The helper
 `scripts/build-pages.mjs` also builds opt-in preview branches into independent
 subdirectories. Publication is serialized to avoid concurrent site replacements.
-After deployment, the browser job visits the actual public URL and saves PNGs
+After deployment, the browser job visits the actual public main URL and, for
+preview-triggered runs, the branch URL as well. It saves PNGs
 in a `browser-review-<workflow-commit>` Actions artifact. Check all jobs: a
 successful deployment followed by a failed browser job is not verified work.
 
@@ -54,16 +55,21 @@ current `preview/<lowercase-hyphenated-name>` branches below:
 
 `https://triim.github.io/sudoku_explorables/previews/<name>/`
 
-Create a preview branch from the current bootstrap, make its changes, and push
-it. Its build uses the corresponding nested Vite base, so experiments have
+Create a preview branch from the current bootstrap, commit its changes, and push
+it. Give the preview its own commit: Pages identifies deployments by the
+triggering SHA. A different artifact uploaded with an already-deployed SHA
+reused the previous site during 02A verification. The preview build uses its
+corresponding nested Vite base, so experiments have
 independent direct URLs. The branch must keep the bootstrap build commands and
 pass its own checks. Verify that branch URL with `PREVIEW_URL` and save separate
 desktop/mobile evidence. Main is not replaced by an experimental branch.
 
 These are **moving branch URLs**, not immutable deployment URLs. Compare them
 using each URL's `review.json` and archived screenshots. Old branch heads are
-not retained as live sites. Delete a retired preview branch, then rerun the
-workflow on main to remove its published directory. Branch names and commit
+not retained as live sites. Delete a retired preview branch, then push a new main
+commit recording its retirement to remove its published directory. A same-SHA
+workflow rerun is not a reliable way to change the published set of branches.
+Branch names and commit
 hashes of opted-in previews are intentionally public review metadata.
 
 ## Privacy and operational checks

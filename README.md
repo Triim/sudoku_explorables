@@ -9,8 +9,9 @@ relationships, and constraints in a grid that initially appears to contain only
 numbers. The artistic direction combines contemporary minimalist editorial
 design with inspiration from Japanese compositional principles.
 
-Phases 00A, 00B, and 01 are complete. Phase 02A adds a neutral React/TypeScript/Vite
-laboratory, automated checks, and GitHub Actions → GitHub Pages deployment.
+Phases 00A, 00B, 01, and 02A are complete. A neutral React/TypeScript/Vite
+laboratory is deployed through GitHub Actions → GitHub Pages and verified in
+desktop/mobile browsers.
 The learning architecture remains a proposal. Final language, typography,
 palette, and chapter scope remain open. Phase 02B has not started.
 

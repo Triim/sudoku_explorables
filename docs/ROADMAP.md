@@ -55,8 +55,8 @@ approval of P01–P06 or permission to begin Phase 02.
 
 ## Phase 02A — Frontend Bootstrap & Preview Deployment
 
-**Status:** implementation and local verification complete; live verification
-is recorded in [the review record](reviews/PHASE_02A.md).
+**Status:** completed, including public GitHub Pages and actual desktop/mobile
+browser verification. Evidence is in [the review record](reviews/PHASE_02A.md).
 
 - **Objective:** establish a small frontend and a public review environment.
 - **Deliverables:** React/TypeScript/Vite lab, one interactive smoke grid,
