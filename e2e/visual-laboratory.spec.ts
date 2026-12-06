@@ -78,6 +78,7 @@ test('visual alternatives, real interactions, and review captures', async ({page
       if(info.project.name === 'mobile') {
         await page.getByRole('button',{name:'Expand diagram'}).click()
         expect((await page.locator('.pinned-stage .study-board').boundingBox())!.width).toBeGreaterThan(250)
+        await page.locator('.pinned-stage').scrollIntoViewIfNeeded()
         await capture('narrative-pinned-expanded', 'expanded mobile diagram', false)
         await page.getByRole('button',{name:'Compact diagram'}).click()
       }

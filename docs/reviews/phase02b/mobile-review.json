@@ -1,0 +1,174 @@
+{
+  "source": {
+    "ref": "main",
+    "commit": "58a8dbac0b8131fac9a5b73c583e9dc773f56cd6"
+  },
+  "url": "https://triim.github.io/sudoku_explorables/",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "capturedAt": "2026-12-06T19:29:43.144Z",
+  "captures": [
+    {
+      "image": "mobile-editorial-measure-en.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/editorial/?variant=measure&lang=en",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-editorial-measure-ru.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/editorial/?variant=measure&lang=ru",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-editorial-margin-en.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/editorial/?variant=margin&lang=en",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-editorial-margin-ru.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/editorial/?variant=margin&lang=ru",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-editorial-field-en.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/editorial/?variant=field&lang=en",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-editorial-field-ru.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/editorial/?variant=field&lang=ru",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-grammar-pencil-single.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/visual-grammar/?variant=pencil&scene=single",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-grammar-pencil-hidden.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/visual-grammar/?variant=pencil&scene=hidden",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-grammar-pencil-geometry.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/visual-grammar/?variant=pencil&scene=geometry",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-grammar-pencil-geometry-escape.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/visual-grammar/?variant=pencil&scene=geometry",
+      "state": "broken premise"
+    },
+    {
+      "image": "mobile-grammar-ledger-single.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/visual-grammar/?variant=ledger&scene=single",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-grammar-ledger-hidden.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/visual-grammar/?variant=ledger&scene=hidden",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-grammar-ledger-geometry.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/visual-grammar/?variant=ledger&scene=geometry",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-grammar-ledger-geometry-escape.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/visual-grammar/?variant=ledger&scene=geometry",
+      "state": "broken premise"
+    },
+    {
+      "image": "mobile-narrative-inline.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/narrative/?variant=inline",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-narrative-pinned.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/narrative/?variant=pinned",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-narrative-pinned-scroll-final.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/narrative/?variant=pinned",
+      "state": "scrolled to the third paragraph; held for stable capture"
+    },
+    {
+      "image": "mobile-narrative-pinned-expanded.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/narrative/?variant=pinned",
+      "state": "expanded mobile diagram"
+    },
+    {
+      "image": "mobile-narrative-passage.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/narrative/?variant=passage",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-discovery.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/discovery/?",
+      "state": "initial"
+    },
+    {
+      "image": "mobile-discovery-exclusion.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/discovery/?",
+      "state": "inspected 3 and its peer witness"
+    },
+    {
+      "image": "mobile-discovery-conclusion.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/discovery/?",
+      "state": "derived 4 with complete proof"
+    },
+    {
+      "image": "mobile-motion-aperture-initial.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=aperture",
+      "state": "Initial"
+    },
+    {
+      "image": "mobile-motion-aperture-intermediate.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=aperture",
+      "state": "Intermediate"
+    },
+    {
+      "image": "mobile-motion-aperture-final.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=aperture",
+      "state": "Final"
+    },
+    {
+      "image": "mobile-motion-subtraction-initial.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=subtraction",
+      "state": "Initial"
+    },
+    {
+      "image": "mobile-motion-subtraction-intermediate.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=subtraction",
+      "state": "Intermediate"
+    },
+    {
+      "image": "mobile-motion-subtraction-final.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=subtraction",
+      "state": "Final"
+    },
+    {
+      "image": "mobile-motion-geometry-initial.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=geometry",
+      "state": "Initial"
+    },
+    {
+      "image": "mobile-motion-geometry-intermediate.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=geometry",
+      "state": "Intermediate"
+    },
+    {
+      "image": "mobile-motion-geometry-final.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=geometry",
+      "state": "Final"
+    },
+    {
+      "image": "mobile-motion-geometry-escape.png",
+      "url": "https://triim.github.io/sudoku_explorables/experiments/motion/?variant=geometry",
+      "state": "extra base candidate, no eliminations"
+    }
+  ]
+}

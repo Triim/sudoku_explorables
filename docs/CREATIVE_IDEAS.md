@@ -92,3 +92,33 @@ Additional opportunities include typographic treatment of the optional grid
 count (PR-D03), detail/context changes at BS-B01, contrasting case views at
 PW-B02, and a quieter finish at WH-B04. No new visual metaphor is made binding.
 No Phase 02 visual experiment has been produced in Phase 01.
+
+## Phase 02B experimental evidence — proposals remain open
+
+2026-12-06. Working alternatives and observations are in
+[VISUAL_EXPERIMENTS](VISUAL_EXPERIMENTS.md); exact verification is in the
+[phase review](reviews/PHASE_02B.md).
+
+- **I02 tested:** Subtraction separates an attention filter from an elimination;
+  the candidate atlas also preserves complete candidate labels when digits fade.
+  Recommendation: retain this distinction explicitly in a later slice.
+- **I03 tested:** a conditional X-Wing model moves from grid positions to a
+  labeled relation; the unit ledger offers a nonanimated alternative. Adding
+  an escape candidate breaks the argument. Full-puzzle embedding remains future
+  mathematical work, not an implied property of this schema.
+- **I01 remains untested:** the rock garden was not needed for this phase's
+  chosen questions. It is neither rejected nor promoted to a recurring motif.
+- **I04/I05 remain open:** the 17/16-clue contrast and a purposeful later return
+  were not implemented; this phase selected the exclusion-to-single insight.
+- **I06 — Aperture:** opening one cell into its possibility space can connect
+  magnification to justification. Tested in C; coordinate labels need more
+  mobile space before a production decision.
+- **I07 — Changes in editorial register:** Measure, Margin and Field explore
+  explanation, contemplation and a more assertive opening. Consider changing
+  register when attention changes; avoid making every passage identical.
+- **I08 — A short unit ledger:** translate a geometric pattern into explicit row
+  obligations and reserved columns. Tested alongside the spatial schema; could
+  support a proof without making the rectangle itself seem sufficient.
+
+These are experimental findings and recommendations, not new confirmed
+requirements. No Phase 03 work is authorized by this record.

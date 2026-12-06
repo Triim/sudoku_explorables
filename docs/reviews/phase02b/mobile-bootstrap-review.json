@@ -1,0 +1,12 @@
+{
+  "source": {
+    "ref": "main",
+    "commit": "58a8dbac0b8131fac9a5b73c583e9dc773f56cd6"
+  },
+  "url": "https://triim.github.io/sudoku_explorables/",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "capturedAt": "2026-12-06T19:29:28.088Z"
+}

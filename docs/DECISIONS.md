@@ -138,3 +138,28 @@ requirement and the earlier restoration recorded above. `Triim/sudoku_explorable
 is public; GitHub Pages remains the sole host. AGENTS, deployment instructions,
 README, roadmap, and review status now follow this corrected authority. No
 ChatGPT connector access or additional hosting provider was introduced.
+
+## Phase 02B experimental choices — not an approved visual system
+
+2026-12-06. The Phase 02B brief explicitly authorizes visual experiments,
+intermediate commits and GitHub Pages deployment. Before implementation,
+`gh repo view Triim/sudoku_explorables --json isPrivate` returned `false`;
+the Phase 02A completion workflow was successful and live `review.json` matched
+`d50a2365d7cf79bd65912ec7fd6b225718728640`. No visibility change was made.
+Historical private-repository events above are superseded history, not current
+requirements; the roadmap's outdated deliverable wording has been corrected.
+
+| ID | Choice / status | Rationale and limits |
+| --- | --- | --- |
+| I02B-1 | Three preserved editorial variants: Measure, Margin, Field. Experimental. | Compare type, title scale, surface, tonal weight and composition using the same EN/RU content. No identity or language chosen. |
+| I02B-2 | Two bounded concrete specimens plus one conditional fish schema. Local verification choice. | NS-B01/B02/B03 and GE-B01/B02/B04 can be explored without inventing a full solver or asserting an unverified puzzle embedding. Certificates and test-only search stay outside the deployed bundle. |
+| I02B-3 | Pencil matrix, exclusion ledger and unit-obligation comparison. Experimental. | Compare global context with explicit causes; preserve filtering/elimination semantics. A small shared lab board is disposable, not the production renderer. |
+| I02B-4 | Native SVG interpolation, CSS, local React state, and IntersectionObserver. Local implementation choice. | These studies need no animation dependency or universal scene system. Replay/pause/scrub/static reduced-motion states and native scrolling retain agency. |
+| I02B-5 | Inline, selectively pinned and expanded passages all remain accessible. Experimental. | Attention changes may justify different layouts. Mobile pinning includes a full-size diagram alternative. No single layout is imposed on the longread. |
+| R02B-1 | Recommend Measure + atlas/detail + Subtraction + exclusion-to-single as a vertical-slice discussion candidate. Recommendation only. | Strong connection between causes and conclusion in the observed implementation. Margin/Field and other layouts remain alternatives; no learner study or author acceptance is claimed. |
+
+[VISUAL_EXPERIMENTS](VISUAL_EXPERIMENTS.md) records observations separately from
+judgments, limitations and open decisions. Publication language, final title,
+Japanese pairings, fonts, palette, chapter scope, solver, universal scenes and
+production architecture remain open. Phase 03 is explicitly gated on author
+review and further authorization; successful deployment is not approval.

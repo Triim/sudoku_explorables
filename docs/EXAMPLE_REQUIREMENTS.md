@@ -119,3 +119,15 @@ XYZ countercase when a target does not see the pivot. These checks support the
 logical contracts only; they do not certify any unselected full-grid embedding.
 The persisted EX-P04 record remains the only concrete puzzle fixture verified
 in this phase.
+
+## Phase 02B laboratory selections
+
+The Phase 01 registry above remains a set of production/example requirements.
+The laboratory now has three deliberately scoped selections, recorded in
+[PHASE_02B_SPECIMENS](examples/PHASE_02B_SPECIMENS.md): EX-N01-LAB (constructed
+naked single), EX-N02-LAB (hidden single in the original EX-P04 state), and
+EX-F01-SCHEMA (conditional X-Wing support plus a broken premise). Nine added
+certificates check their structure, candidates, witnesses, inference and
+counterfactuals. This does not select all future practice states or certify a
+real-puzzle embedding of the fish schema. The original EX-P04 uniqueness was
+also rechecked by exhaustive enumeration.

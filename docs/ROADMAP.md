@@ -73,7 +73,9 @@ browser verification. Evidence is in [the review record](reviews/PHASE_02A.md).
 
 ## Phase 02B — Visual Laboratory
 
-**Status:** not started.
+**Status:** completed as working experiments for author review. See
+[VISUAL_EXPERIMENTS](VISUAL_EXPERIMENTS.md) and [the review record](reviews/PHASE_02B.md).
+No final design direction is approved; Phase 03 remains not started.
 
 - **Objective:** discover visual and interaction approaches that serve the
   learning requirements.
@@ -83,8 +85,8 @@ browser verification. Evidence is in [the review record](reviews/PHASE_02A.md).
 - **Dependencies:** Phase 01 outcomes and representative learning situations;
   unresolved language and device needs must be made explicit in experiments.
 - **Exit criteria:** comparisons explain what helps or obstructs understanding;
-  legibility and continuity have been assessed; selected and rejected approaches
-  have rationale. No optional metaphor is made compulsory by experimentation.
+  legibility and continuity have been assessed; recommended approaches and preserved alternatives
+  have recorded rationale; rejection is not required before author review. No optional metaphor is made compulsory by experimentation.
 
 ## Phase 03 — Vertical Slice
 
@@ -167,8 +169,9 @@ choices and whether they should survive the prototype.
 Later evidence may reopen learning, visual, or technical decisions. Record the
 reason and affected scope instead of treating these phases as irreversible.
 There are no speculative calendar estimates. Phase 01 stops with its documented
-proposal and author-review questions. Phase 02A is the authorized technical
-bootstrap; Phase 02B has not started. Before a visual
+proposal and author-review questions. Phase 02A established the technical
+bootstrap; Phase 02B delivered comparative browser experiments. Phase 03 awaits
+author review and explicit authorization. Before a later visual
 experiment uses a concrete state, validate it under EXAMPLE_REQUIREMENTS;
 explicit conditional schemas remain distinct from real-puzzle fixtures.
 

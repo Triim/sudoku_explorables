@@ -95,3 +95,24 @@ the screenshots and inspect legibility, clipping, focus, and content flow;
 passing compilation or a screenshot file's existence is not visual review.
 GitHub Actions retains screenshots associated with its run/commit. See
 [deployment](DEPLOYMENT.md) for privacy, publication, and branch previews.
+
+## Phase 02B additions
+
+Five independent catalog components add bounded editorial, candidate, motion,
+spatial and discovery studies. `src/lab/` contains their disposable shared board,
+verified specimens, query-choice helper, SVG figures and scoped styles. It is
+not a general renderer, solver or scene framework. Candidate calculation only
+subtracts placed peers; the bounded MRV audit lives in a test file and is absent
+from the browser bundle. No runtime dependency was added.
+
+`e2e/visual-laboratory.spec.ts` exercises every major variant, English/Russian
+specimens, filtering invariance, derived values, premise challenges, scrolling,
+manual override, mobile expansion, replay/pause/reduced motion and direct URLs.
+It captures initial/intermediate/final motion PNGs and a short WebM per viewport.
+Set `VISUAL_ARTIFACT_DIR` for these captures (default `artifacts/phase02b`). The
+original smoke checks retain `ARTIFACT_DIR`. Use distinct local/live directories.
+The workflow already archives all of `artifacts/`; no hosting change is needed.
+
+Permanent live evidence and its source/viewport metadata are under
+`docs/reviews/phase02b/`. These repository files are not included in Pages output.
+The normal `dist/` publication and source-map restrictions remain unchanged.

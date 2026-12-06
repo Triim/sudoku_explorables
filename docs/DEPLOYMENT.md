@@ -97,3 +97,14 @@ Official references: [custom Actions workflows](https://docs.github.com/en/pages
 
 See [the review record](reviews/PHASE_02A.md) for status, commit association,
 actual desktop/mobile screenshots, and verification limits.
+
+
+## Phase 02B evidence
+
+The same workflow publishes the catalog's five additional experiment families.
+No hosting configuration changed. See [the review](reviews/PHASE_02B.md),
+[direct alternatives](VISUAL_EXPERIMENTS.md), and the permanent
+[screenshot/recording index](reviews/phase02b/README.md). CI archives both the
+original smoke suite and the visual suite under the existing commit-keyed
+`browser-review-<workflow-commit>` artifact. Source `review.json` remains the
+authority for live commit identity.

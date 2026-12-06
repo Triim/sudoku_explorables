@@ -9,16 +9,19 @@ relationships, and constraints in a grid that initially appears to contain only
 numbers. The artistic direction combines contemporary minimalist editorial
 design with inspiration from Japanese compositional principles.
 
-Phases 00A, 00B, 01, and 02A are complete. A neutral React/TypeScript/Vite
-laboratory is deployed through GitHub Actions → GitHub Pages and verified in
-desktop/mobile browsers.
+Phases 00A, 00B, 01, 02A, and 02B are complete. The React/TypeScript/Vite
+Visual Laboratory contains five families of working experiments, deployed
+through GitHub Actions → GitHub Pages and verified in desktop/mobile browsers.
 The learning architecture remains a proposal. Final language, typography,
-palette, and chapter scope remain open. Phase 02B has not started.
+palette, and chapter scope remain open. Phase 03 awaits author review and
+explicit authorization.
 
 Public review: **https://triim.github.io/sudoku_explorables/**
 
-The repository is public by the author’s explicit instruction. This is a technical review environment, not the
-finished longread. Try the [interactive grid](https://triim.github.io/sudoku_explorables/experiments/grid-smoke/).
+The repository is public by the author’s explicit instruction. This is a visual review environment, not the
+finished longread. Start with the [experiment index](docs/VISUAL_EXPERIMENTS.md)
+and [screenshots and recordings](docs/reviews/phase02b/README.md). The original
+bootstrap remains available as the [interactive grid](https://triim.github.io/sudoku_explorables/experiments/grid-smoke/).
 
 ## Development
 
@@ -41,6 +44,8 @@ for main/branch review URLs and privacy requirements.
 | --- | --- |
 | [Technical foundation](docs/TECHNICAL_FOUNDATION.md) | Stack, local commands, experiments, and verification. |
 | [Deployment](docs/DEPLOYMENT.md) | GitHub Pages, branch previews, and privacy. |
+| [Visual experiments](docs/VISUAL_EXPERIMENTS.md) | Every direct alternative, observations, recommendations and open decisions. |
+| [Phase 02B review](docs/reviews/PHASE_02B.md) | Mathematical/browser verification and permanent visual evidence. |
 | [Phase 02A review](docs/reviews/PHASE_02A.md) | Verification results and review evidence. |
 | [AGENTS.md](AGENTS.md) | Repository rules and phase boundaries. |
 | [Project vision](docs/PROJECT_VISION.md) | Central promise and the original Phase 00B outline. |
