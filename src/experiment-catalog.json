@@ -3,5 +3,15 @@
     "slug": "grid-smoke",
     "title": "Interactive grid",
     "description": "Select a cell, enter a digit, and check a local conflict."
+  },
+  {
+    "slug": "editorial",
+    "title": "A — Editorial composition",
+    "description": "How can type, space and surface make the same argument feel different? Three compositions, English and Russian."
+  },
+  {
+    "slug": "visual-grammar",
+    "title": "B — A vocabulary of possibility",
+    "description": "How should candidates, exclusions and evidence look? Compare a candidate atlas with an exclusion ledger."
   }
 ]

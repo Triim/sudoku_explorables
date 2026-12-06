@@ -10,7 +10,7 @@ rationale under [DECISIONS.md](DECISIONS.md).
 **Status:** completed.
 
 - **Objective:** establish independent repositories and a shared local workspace.
-- **Deliverables:** private Sudoku repository, minimal README and project rules,
+- **Deliverables:** independent Sudoku repository (now public by the author’s later correction), minimal README and project rules,
   Yahtzee reference notes, and the multi-root VS Code workspace.
 - **Dependencies:** existing local Yahtzee work and authenticated GitHub access.
 - **Exit criteria:** independent Git roots and correct remotes; preserved Yahtzee

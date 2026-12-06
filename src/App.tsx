@@ -14,20 +14,20 @@ export function App() {
       <main id="content">
         {experiment ? <>
           <a className="back-link" href={base}>All experiments</a>
-          <p className="eyebrow">Technical smoke test</p>
+          <p className="eyebrow">{experiment.slug === 'grid-smoke' ? 'Technical smoke test' : 'Phase 02B / Visual Laboratory'}</p>
           <h1>{experiment.title}</h1>
-          <p className="intro">A small test of the grid and its controls. The visual treatment is provisional.</p>
+          <p className="intro">{experiment.description}</p>
           <experiment.Component />
         </> : path === '/' ? <>
           <p className="eyebrow">Work in progress</p>
           <h1>Preview laboratory</h1>
-          <p className="intro">A place to try independent Sudoku experiments. This is a working preview of the project.</p>
+          <p className="intro">Five studies in seeing: composition, notation, transformation, rhythm, and discovery. Every alternative stays open for comparison; no final visual identity is selected.</p>
           <section aria-labelledby="experiments-title">
             <h2 id="experiments-title">Experiments</h2>
             <ul className="experiment-list">{experiments.map((item) => <li key={item.slug}>
               <h3><a href={`${base}experiments/${item.slug}/`}>{item.title}</a></h3>
               <p>{item.description}</p>
-              <span className="muted">Technical smoke test</span>
+              <span className="muted">{item.slug === 'grid-smoke' ? 'Phase 02A / Foundation' : 'Phase 02B / Working experiment'}</span>
             </li>)}</ul>
           </section>
         </> : <>
