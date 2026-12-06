@@ -40,7 +40,9 @@ The initial React/TypeScript/Vite stack is selected only as the laboratory found
 
 - GitHub Pages is the sole host, through GitHub Actions. The author's deployment
   correction supersedes the obsolete hosting paragraph in the original 02A brief.
-- Keep `Triim/sudoku_explorables` private. Do not grant ChatGPT repository access.
+- Keep `Triim/sudoku_explorables` public, as explicitly corrected by the author
+  on 2026-12-06. This supersedes the original private-repository requirement.
+  Do not grant ChatGPT repository access through an app or connector.
 - Stable review URL: https://triim.github.io/sudoku_explorables/ . Keep Vite's
   production base `/sudoku_explorables/`; branch previews override it explicitly.
 - Publish only built `dist/`. Never publish internal docs, source maps, credentials,

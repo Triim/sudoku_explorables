@@ -81,7 +81,7 @@ permanent feature.
 | Which layouts, visual encodings, textures, and transitions serve the learning? | Phase 02 comparisons, then Phase 03 evidence. |
 | Which devices, access needs, and motion alternatives must the experience support? | Requirements in Phases 01–02, evaluated in Phase 03. |
 | Which optional creative ideas earn inclusion? | Experiments in Phases 02–03 and subsequent chapter work. |
-| When is the completed longread ready for public release? | GitHub Pages is selected for review; the repository stays private. Final longread release remains Phase 07. |
+| When is the completed longread ready for public release? | GitHub Pages is selected for review; the repository is public by the author’s later correction. Final longread release remains Phase 07. |
 
 ## Deferred implementation decisions
 
@@ -117,7 +117,7 @@ future fixture selection remain open. No Phase 02 work has started.
 | ID | Decision and authority | Rationale and limits |
 | --- | --- | --- |
 | D10 | React + strict TypeScript + Vite; ESLint, Vitest, and browser verification. Phase 02A brief. | Minimal static interactive lab; no backend or universal framework. Exact versions are locked. |
-| D11 | GitHub Pages only; Actions deployment; private source repository; public review site. Author's explicit 02A deployment correction. | Supersedes the previous hosting proposal. No other provider, repository access grant, or paid upgrade is introduced. |
+| D11 | GitHub Pages only; Actions deployment; public source repository and public review site. Author's explicit 02A hosting and later visibility corrections. | Supersedes the previous hosting proposal. No other provider, repository access grant, or paid upgrade is introduced. |
 | D12 | Every substantial visual change needs a live URL, exact Git commit, actual desktop/mobile screenshots, review description, and limitations. Phase 02A brief. | Makes visual work reviewable and distinguishes browser evidence from compilation. |
 | I02A-1 | Plain CSS, HTML cell buttons, SVG box lines, and local component state. Implementation choice under 02A. | Exercises responsive rendering and accessible input without selecting final visual identity. |
 | I02A-2 | A small experiment catalog supplies index, components, and static direct-link pages. | GitHub Pages has no general server rewrite; emitted HTML entries avoid a router or fragile SPA fallback. |
@@ -130,3 +130,11 @@ proposal with GitHub Pages; project-local Vercel configuration was removed and
 no external Vercel project was created or modified. Repository inspection found
 it public; it was restored to private under the original privacy requirement.
 The visibility change was verified before pushing frontend work.
+
+
+2026-12-06 — Final visibility correction: the author explicitly requested a
+public repository ("публичный репо"). This supersedes the initial private-source
+requirement and the earlier restoration recorded above. `Triim/sudoku_explorables`
+is public; GitHub Pages remains the sole host. AGENTS, deployment instructions,
+README, roadmap, and review status now follow this corrected authority. No
+ChatGPT connector access or additional hosting provider was introduced.

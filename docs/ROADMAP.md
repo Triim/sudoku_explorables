@@ -64,8 +64,8 @@ browser verification. Evidence is in [the review record](reviews/PHASE_02A.md).
   GitHub Pages publication with `/sudoku_explorables/` as the base path.
 - **Dependencies:** Phase 01 delivery (not curriculum approval), explicit 02A
   authorization, and the author's GitHub Pages deployment correction.
-- **Exit criteria:** local app and production build work; checks pass; the private
-  repository publishes a public review; the actual live page has desktop/mobile
+- **Exit criteria:** local app and production build work; checks pass; the public
+  repository (author’s final visibility correction) publishes a public review; the actual live page has desktop/mobile
   interaction and screenshot evidence tied to a Git commit. Deployment blockers
   must be stated rather than replaced with another provider.
 - **Boundary:** neutral technical shell only; no chapters, full engine, final

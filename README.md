@@ -17,7 +17,7 @@ palette, and chapter scope remain open. Phase 02B has not started.
 
 Public review: **https://triim.github.io/sudoku_explorables/**
 
-The repository remains private. This is a technical review environment, not the
+The repository is public by the author’s explicit instruction. This is a technical review environment, not the
 finished longread. Try the [interactive grid](https://triim.github.io/sudoku_explorables/experiments/grid-smoke/).
 
 ## Development

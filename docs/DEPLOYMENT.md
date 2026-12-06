@@ -6,7 +6,7 @@ The author's Phase 02A deployment correction selects **GitHub Pages only**,
 via GitHub Actions. It supersedes the earlier hosting paragraph in the brief.
 Do not configure another provider or alter external projects.
 
-- Repository: private `Triim/sudoku_explorables`.
+- Repository: public `Triim/sudoku_explorables`, per the author’s final visibility correction.
 - Stable public review URL: <https://triim.github.io/sudoku_explorables/>.
 - Grid: <https://triim.github.io/sudoku_explorables/experiments/grid-smoke/>.
 - Vite base: `/sudoku_explorables/`.
@@ -14,7 +14,8 @@ Do not configure another provider or alter external projects.
 
 This is the development/review site. It is not publication of a completed
 longread, nor approval of the learning architecture or final visual identity.
-The site is public without GitHub login; the source repository must remain private.
+Both the site and source repository are public. The author’s later explicit
+"публичный репо" instruction supersedes the original private-repository condition.
 No ChatGPT GitHub repository access is requested or granted by this workflow.
 
 ## Automatic publication
@@ -74,19 +75,20 @@ hashes of opted-in previews are intentionally public review metadata.
 
 ## Privacy and operational checks
 
-- Never change the repository to public as a deployment workaround. Verify with
-  `gh repo view Triim/sudoku_explorables --json isPrivate`.
+- Keep the repository public as explicitly requested by the author. Verify with
+  `gh repo view Triim/sudoku_explorables --json isPrivate` (`false` is expected).
 - Upload `dist/`, never the checkout, `docs/`, `.git/`, or environment files.
   Vite production source maps are disabled. The compiled browser application
-  is necessarily public; repository documentation and credentials are not.
+  and repository documentation are publicly accessible on GitHub. Internal docs
+  are not served by the Pages site. Credentials must never enter either surface.
 - Keep secrets out of all frontend code and `VITE_*` variables. This app needs none.
 - Browser checks require 404s for internal documentation, source, package,
   environment, and Git paths. The review site requests no indexing through
   HTML metadata; this is not access control.
 - A publication failure leaves the previously deployed site in place. Check
   the Actions error before retrying; do not silently substitute another host.
-- A Pages-enabled account tier is required for a private source repository.
-  Enabling Pages succeeded for this repository on 2026-12-06 without an upgrade.
+- No paid hosting service or account upgrade was introduced. The source
+  repository and Pages site use the visibility explicitly selected by the author.
 
 Official references: [custom Actions workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages),
 [Pages visibility and availability](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).

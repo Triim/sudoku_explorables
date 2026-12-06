@@ -23,7 +23,7 @@ is recorded in [review.json](https://triim.github.io/sudoku_explorables/review.j
 | Navigation/assets | Index and direct experiment reload work; no console/page/request/asset errors. |
 | Internal paths | Documentation, source, package, environment, and Git paths return 404. |
 | Visual inspection | Actual index/grid screenshots opened at both widths; readable cells and labels, no horizontal overflow. Mobile controls flow below the grid and require vertical scrolling. |
-| Privacy/isolation | GitHub private; public Pages needs no login; Yahtzee HEAD/status/diffs match the pre-phase baseline. No external hosting project changes. |
+| Visibility/isolation | GitHub public by the author’s final correction; public Pages needs no login; Yahtzee HEAD/status/diffs match the pre-phase baseline. No external hosting project changes. |
 
 Permanent screenshots from the actual public main site, with viewport/commit
 metadata beside them:
@@ -67,8 +67,8 @@ in addition to main, and allows its 60-second metadata wait within the test time
 - GitHub Pages has a stable main URL and moving preview-branch subdirectories;
   no permanent per-deployment URLs. Use commit metadata and archived images
   for exact comparisons.
-- GitHub repository privacy was found inconsistent with the brief and restored
-  to private before frontend commits were pushed. No external Vercel projects
-  or Yahtzee files were modified.
+- The author’s final "публичный репо" instruction supersedes the original
+  private-repository requirement. The repository is now intentionally public.
+  No external Vercel projects or Yahtzee files were modified.
 
 Stop after 02A. Phase 02B requires its own instruction.
