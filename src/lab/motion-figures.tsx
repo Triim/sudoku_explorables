@@ -27,7 +27,7 @@ export function Subtraction({ progress: p }: { progress: number }) {
       const x = 135 + i % 9 * 50, y = 55 + Math.floor(i / 9) * 50
       return <g key={i} opacity={peer || selected ? 1 : 1 - p * .88}>
         <rect x={x} y={y} width="50" height="50" fill={selected ? 'var(--lab-accent)' : peer ? 'var(--lab-wash)' : 'none'} stroke="currentColor" strokeOpacity=".3"/>
-        <text x={x + 25} y={y + 34} textAnchor="middle" fontSize="25" fill={selected ? 'var(--lab-paper)' : 'currentColor'}>{v || (selected ? '?' : '')}</text>
+        <text x={x + 25} y={y + 34} textAnchor="middle" fontSize="25" style={{fill: selected ? 'var(--lab-paper)' : 'currentColor'}} fill={selected ? 'var(--lab-paper)' : 'currentColor'}>{v || (selected ? '?' : '')}</text>
       </g>
     })}
     <text x="360" y="547" textAnchor="middle" className="svg-label">20 peers remain. Everything else is still there.</text>
