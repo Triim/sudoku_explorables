@@ -13,5 +13,20 @@
     "slug": "visual-grammar",
     "title": "B — A vocabulary of possibility",
     "description": "How should candidates, exclusions and evidence look? Compare a candidate atlas with an exclusion ledger."
+  },
+  {
+    "slug": "motion",
+    "title": "C — Continuity studies",
+    "description": "Can a transformation carry a mathematical thought? Open a cell, quiet its context, extract a relation."
+  },
+  {
+    "slug": "narrative",
+    "title": "D — One thought, three ways through",
+    "description": "How does the spatial rhythm of a longread change attention? Inline, pinned and expanding illustrations."
+  },
+  {
+    "slug": "discovery",
+    "title": "E — Eight small impossibilities",
+    "description": "Can a necessary value feel discovered? Inspect exclusions and let a naked single emerge."
   }
 ]
