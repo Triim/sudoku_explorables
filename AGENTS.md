@@ -19,8 +19,9 @@
 
 Phases 00A, 00B, and 01 are complete. Phase 01 delivered a learning and narrative
 proposal, storyboards, research, and a verified mathematical specimen. Its
-proposals are not a finalized curriculum. Phase 02 has not started; wait for its
-explicit task before proceeding. Consult `docs/ROADMAP.md` for phase boundaries.
+proposals are not a finalized curriculum. Phase 02A establishes the frontend and
+GitHub Pages review deployment. Stop after verifying 02A; do not begin Phase 02B
+without its explicit task. Consult `docs/ROADMAP.md` for phase boundaries.
 
 `docs/NARRATIVE_ARCHITECTURE.md` and `docs/chapters/` own the current narrative
 proposal; the 00B outline in PROJECT_VISION.md is retained as context. Preserve
@@ -32,4 +33,23 @@ Use `docs/DECISIONS.md` to distinguish confirmed decisions, working assumptions,
 provisional curriculum proposals, creative ideas, open questions, and deferred
 implementation decisions. Do not promote proposals to requirements without
 author approval and recorded rationale. In particular, the rock-garden idea,
-chapter sequence, publication language, and technology stack remain undecided.
+chapter sequence, publication language, and final visual identity remain undecided.
+The initial React/TypeScript/Vite stack is selected only as the laboratory foundation.
+
+## Frontend and deployment rules
+
+- GitHub Pages is the sole host, through GitHub Actions. The author's deployment
+  correction supersedes the obsolete hosting paragraph in the original 02A brief.
+- Keep `Triim/sudoku_explorables` private. Do not grant ChatGPT repository access.
+- Stable review URL: https://triim.github.io/sudoku_explorables/ . Keep Vite's
+  production base `/sudoku_explorables/`; branch previews override it explicitly.
+- Publish only built `dist/`. Never publish internal docs, source maps, credentials,
+  or the repository checkout. Do not modify external hosting projects or Yahtzee.
+- Read docs/TECHNICAL_FOUNDATION.md and docs/DEPLOYMENT.md before frontend work.
+  Add experiments through the catalog and independent component files.
+- Run `npm run check`. For substantial visual changes, additionally verify the
+  deployed URL with `npm run test:browser`, inspect real 1440×900 and 390×844
+  screenshots, and report the exact source commit, review URL, ready-to-review
+  behavior, and limitations. A build alone is not visual verification.
+- No complete chapters, full solver, final design system, or generic narrative
+  infrastructure belongs to 02A. Neutral lab labels do not decide publication language.

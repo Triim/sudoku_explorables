@@ -3,3 +3,11 @@
 Thumbs.db
 *.swp
 *.swo
+
+# Dependencies, builds, credentials, and local review evidence
+node_modules/
+dist/
+.env*
+artifacts/
+test-results/
+playwright-report/

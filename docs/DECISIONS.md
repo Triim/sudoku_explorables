@@ -1,7 +1,7 @@
 # Decisions and unresolved choices
 
 Purpose: be the authoritative record of decision status. Updated 2026-12-05
-through Phase 01. “Confirmed” means explicitly established in the author’s
+through Phase 02A (2026-12-06). “Confirmed” means explicitly established in the author’s
 phase briefs, not that every elaboration in these documents has
 received separate approval.
 
@@ -81,14 +81,15 @@ permanent feature.
 | Which layouts, visual encodings, textures, and transitions serve the learning? | Phase 02 comparisons, then Phase 03 evidence. |
 | Which devices, access needs, and motion alternatives must the experience support? | Requirements in Phases 01–02, evaluated in Phase 03. |
 | Which optional creative ideas earn inclusion? | Experiments in Phases 02–03 and subsequent chapter work. |
-| Where will the work be hosted and with what repository/publication visibility? | Prepare in later phases; explicit publication decision in Phase 07. |
+| When is the completed longread ready for public release? | GitHub Pages is selected for review; the repository stays private. Final longread release remains Phase 07. |
 
 ## Deferred implementation decisions
 
-React, TypeScript, Vite, SVG, animation libraries, and content authoring formats
-are candidates partly informed by Yahtzee, not selected dependencies. Rendering
-technology, state management, solver design, validation tooling, content schema,
-narrative architecture, deployment, and persistence remain undecided.
+React, strict TypeScript, Vite, plain CSS, and inline SVG are selected for the
+Phase 02A laboratory. GitHub Pages through Actions is the sole deployment target.
+Animation libraries, content authoring formats, solver design, content schema,
+production narrative infrastructure, and persistence remain deferred. The initial
+stack is a small working foundation, not a commitment to a final scene framework.
 
 Choose only the tools needed for an authorized experiment when its requirements
 are known. Record whether a choice is disposable, local to the slice, or a
@@ -109,3 +110,23 @@ requirements. Independently checked the supplied 17-clue puzzle and ambiguity
 witnesses. Recorded P01–P06, the brief's A05 audience assumption, and proposed
 A06 scaffold. Delivery is complete; author acceptance of those proposals and
 future fixture selection remain open. No Phase 02 work has started.
+
+
+## Phase 02A implementation decisions
+
+| ID | Decision and authority | Rationale and limits |
+| --- | --- | --- |
+| D10 | React + strict TypeScript + Vite; ESLint, Vitest, and browser verification. Phase 02A brief. | Minimal static interactive lab; no backend or universal framework. Exact versions are locked. |
+| D11 | GitHub Pages only; Actions deployment; private source repository; public review site. Author's explicit 02A deployment correction. | Supersedes the previous hosting proposal. No other provider, repository access grant, or paid upgrade is introduced. |
+| D12 | Every substantial visual change needs a live URL, exact Git commit, actual desktop/mobile screenshots, review description, and limitations. Phase 02A brief. | Makes visual work reviewable and distinguishes browser evidence from compilation. |
+| I02A-1 | Plain CSS, HTML cell buttons, SVG box lines, and local component state. Implementation choice under 02A. | Exercises responsive rendering and accessible input without selecting final visual identity. |
+| I02A-2 | A small experiment catalog supplies index, components, and static direct-link pages. | GitHub Pages has no general server rewrite; emitted HTML entries avoid a router or fragile SPA fallback. |
+| I02A-3 | Build main plus opt-in `preview/<name>` branches into one Pages artifact. | Pages has one site per repository. Branch subdirectories permit independent public comparisons; URLs track current branch heads, not immutable historical deployments. |
+| I02A-4 | Defer animation dependencies and Markdown/MDX/scene schemas. | Current behavior needs neither choreography nor content compilation. Revisit after actual experiments; rationale in TECHNICAL_FOUNDATION.md. |
+
+2026-12-06 — Phase 02A: preserved the 01 proposals; added the neutral laboratory,
+checks, and Pages workflow. The author explicitly replaced the obsolete Vercel
+proposal with GitHub Pages; project-local Vercel configuration was removed and
+no external Vercel project was created or modified. Repository inspection found
+it public; it was restored to private under the original privacy requirement.
+The visibility change was verified before pushing frontend work.

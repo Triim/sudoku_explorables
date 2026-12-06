@@ -1,0 +1,91 @@
+# Preview deployment
+
+## Hosting authority and destination
+
+The author's Phase 02A deployment correction selects **GitHub Pages only**,
+via GitHub Actions. It supersedes the earlier hosting paragraph in the brief.
+Do not configure another provider or alter external projects.
+
+- Repository: private `Triim/sudoku_explorables`.
+- Stable public review URL: <https://triim.github.io/sudoku_explorables/>.
+- Grid: <https://triim.github.io/sudoku_explorables/experiments/grid-smoke/>.
+- Vite base: `/sudoku_explorables/`.
+- Pages source: GitHub Actions (`build_type: workflow`). HTTPS is enforced.
+
+This is the development/review site. It is not publication of a completed
+longread, nor approval of the learning architecture or final visual identity.
+The site is public without GitHub login; the source repository must remain private.
+No ChatGPT GitHub repository access is requested or granted by this workflow.
+
+## Automatic publication
+
+`.github/workflows/checks.yml` runs type checking, lint, units, and a production
+build on pushes and pull requests. A main or `preview/<name>` push then builds
+the Pages site, uploads **only `dist/`**, and uses `actions/deploy-pages` with
+the built-in short-lived Actions identity. No personal token or paid hosting
+service is introduced. PR events cannot publish.
+
+The publication job always checks out `main` for the stable root. The helper
+`scripts/build-pages.mjs` also builds opt-in preview branches into independent
+subdirectories. Publication is serialized to avoid concurrent site replacements.
+After deployment, the browser job visits the actual public URL and saves PNGs
+in a `browser-review-<workflow-commit>` Actions artifact. Check all jobs: a
+successful deployment followed by a failed browser job is not verified work.
+
+Run locally before pushing:
+
+```sh
+npm ci
+npm run check
+git push origin main
+gh run list --workflow checks.yml --limit 5
+```
+
+Wait for the matching workflow to finish, inspect its deployment and browser
+jobs, and check the URL in a fresh browser context. `review.json` at each site's
+root records its actual source commit; on preview-triggered runs, the workflow
+commit and stable main commit may differ. Use this file when recording screenshots.
+
+## Independent branch previews
+
+GitHub Pages provides one site per repository, not a separate hosting instance
+for each branch. The workflow preserves main at the root and publishes all
+current `preview/<lowercase-hyphenated-name>` branches below:
+
+`https://triim.github.io/sudoku_explorables/previews/<name>/`
+
+Create a preview branch from the current bootstrap, make its changes, and push
+it. Its build uses the corresponding nested Vite base, so experiments have
+independent direct URLs. The branch must keep the bootstrap build commands and
+pass its own checks. Verify that branch URL with `PREVIEW_URL` and save separate
+desktop/mobile evidence. Main is not replaced by an experimental branch.
+
+These are **moving branch URLs**, not immutable deployment URLs. Compare them
+using each URL's `review.json` and archived screenshots. Old branch heads are
+not retained as live sites. Delete a retired preview branch, then rerun the
+workflow on main to remove its published directory. Branch names and commit
+hashes of opted-in previews are intentionally public review metadata.
+
+## Privacy and operational checks
+
+- Never change the repository to public as a deployment workaround. Verify with
+  `gh repo view Triim/sudoku_explorables --json isPrivate`.
+- Upload `dist/`, never the checkout, `docs/`, `.git/`, or environment files.
+  Vite production source maps are disabled. The compiled browser application
+  is necessarily public; repository documentation and credentials are not.
+- Keep secrets out of all frontend code and `VITE_*` variables. This app needs none.
+- Browser checks require 404s for internal documentation, source, package,
+  environment, and Git paths. The review site requests no indexing through
+  HTML metadata; this is not access control.
+- A publication failure leaves the previously deployed site in place. Check
+  the Actions error before retrying; do not silently substitute another host.
+- A Pages-enabled account tier is required for a private source repository.
+  Enabling Pages succeeded for this repository on 2026-12-06 without an upgrade.
+
+Official references: [custom Actions workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages),
+[Pages visibility and availability](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
+
+## Phase 02A evidence
+
+See [the review record](reviews/PHASE_02A.md) for status, commit association,
+actual desktop/mobile screenshots, and verification limits.

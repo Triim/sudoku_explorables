@@ -53,7 +53,25 @@ approval of P01–P06 or permission to begin Phase 02.
   The Phase 01 brief defines delivery as a reviewable proposal, not final author
   approval of the curriculum. No final scripts or visual specifications are required.
 
-## Phase 02 — Visual Experiments
+## Phase 02A — Frontend Bootstrap & Preview Deployment
+
+**Status:** implementation and local verification complete; live verification
+is recorded in [the review record](reviews/PHASE_02A.md).
+
+- **Objective:** establish a small frontend and a public review environment.
+- **Deliverables:** React/TypeScript/Vite lab, one interactive smoke grid,
+  strict checks, Vitest, desktop/mobile browser checks, and GitHub Actions →
+  GitHub Pages publication with `/sudoku_explorables/` as the base path.
+- **Dependencies:** Phase 01 delivery (not curriculum approval), explicit 02A
+  authorization, and the author's GitHub Pages deployment correction.
+- **Exit criteria:** local app and production build work; checks pass; the private
+  repository publishes a public review; the actual live page has desktop/mobile
+  interaction and screenshot evidence tied to a Git commit. Deployment blockers
+  must be stated rather than replaced with another provider.
+- **Boundary:** neutral technical shell only; no chapters, full engine, final
+  identity, elaborate motion, or generic narrative infrastructure.
+
+## Phase 02B — Visual Laboratory
 
 **Status:** not started.
 
@@ -78,7 +96,7 @@ approval of P01–P06 or permission to begin Phase 02.
   for independent application where appropriate, reader observations, and a
   record of technical and editorial constraints discovered.
 - **Dependencies:** an agreed passage from Phase 01 and promising visual
-  approaches from Phase 02; explicitly bounded prototype tooling and logic.
+  approaches from Phase 02B; explicitly bounded prototype tooling and logic.
 - **Exit criteria:** readers can engage with and explain the intended deduction;
   its mathematics is checkable; the passage exposes remaining usability,
   accessibility, and production risks. Evidence supports the next architectural
@@ -149,6 +167,13 @@ choices and whether they should survive the prototype.
 Later evidence may reopen learning, visual, or technical decisions. Record the
 reason and affected scope instead of treating these phases as irreversible.
 There are no speculative calendar estimates. Phase 01 stops with its documented
-proposal and author-review questions. Phase 02 has not started. Before a visual
+proposal and author-review questions. Phase 02A is the authorized technical
+bootstrap; Phase 02B has not started. Before a visual
 experiment uses a concrete state, validate it under EXAMPLE_REQUIREMENTS;
 explicit conditional schemas remain distinct from real-puzzle fixtures.
+
+
+From Phase 02 onward, substantial visual changes require a deployed review URL,
+corresponding Git commit, actual desktop/mobile screenshots, concise review
+scope, and known limitations. GitHub Pages is the sole preview host; this does
+not authorize release of the completed longread before Phase 07.

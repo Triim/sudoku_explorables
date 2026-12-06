@@ -1,0 +1,7 @@
+[
+  {
+    "slug": "grid-smoke",
+    "title": "Interactive grid",
+    "description": "Select a cell, enter a digit, and check a local conflict."
+  }
+]

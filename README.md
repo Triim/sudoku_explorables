@@ -9,16 +9,38 @@ relationships, and constraints in a grid that initially appears to contain only
 numbers. The artistic direction combines contemporary minimalist editorial
 design with inspiration from Japanese compositional principles.
 
-Phases 00A, 00B, and 01 are complete. The learning and narrative architecture
-is documented as a proposal; author-level scope choices remain open. Phase 02 —
-Visual Experiments has not started. The project remains
-in its conceptual and design phase. No application, technology stack, final
-public-facing title, or publication language has been chosen.
+Phases 00A, 00B, and 01 are complete. Phase 02A adds a neutral React/TypeScript/Vite
+laboratory, automated checks, and GitHub Actions → GitHub Pages deployment.
+The learning architecture remains a proposal. Final language, typography,
+palette, and chapter scope remain open. Phase 02B has not started.
+
+Public review: **https://triim.github.io/sudoku_explorables/**
+
+The repository remains private. This is a technical review environment, not the
+finished longread. Try the [interactive grid](https://triim.github.io/sudoku_explorables/experiments/grid-smoke/).
+
+## Development
+
+Node 24 (`nvm use`), then:
+
+```sh
+npm ci
+npm run dev
+npm run check
+```
+
+Open the printed local URL with `/sudoku_explorables/`. After `npm run build`,
+`npm run preview` serves the production output. See the [technical foundation](docs/TECHNICAL_FOUNDATION.md)
+for browser checks and adding experiments, and [deployment](docs/DEPLOYMENT.md)
+for main/branch review URLs and privacy requirements.
 
 ## Documentation
 
 | Document | Purpose |
 | --- | --- |
+| [Technical foundation](docs/TECHNICAL_FOUNDATION.md) | Stack, local commands, experiments, and verification. |
+| [Deployment](docs/DEPLOYMENT.md) | GitHub Pages, branch previews, and privacy. |
+| [Phase 02A review](docs/reviews/PHASE_02A.md) | Verification results and review evidence. |
 | [AGENTS.md](AGENTS.md) | Repository rules and phase boundaries. |
 | [Project vision](docs/PROJECT_VISION.md) | Central promise and the original Phase 00B outline. |
 | [Art direction](docs/ART_DIRECTION.md) | Visual grammar and sourced cultural inspirations. |
