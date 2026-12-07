@@ -22,9 +22,7 @@ proposal, storyboards, research, and a verified mathematical specimen. Its
 proposals are not a finalized curriculum. Phase 02A is complete: the frontend and
 GitHub Pages review deployment are browser-verified. Phase 02B is complete as
 comparative working experiments with live desktop/mobile evidence. Consult
-`docs/VISUAL_EXPERIMENTS.md` and `docs/reviews/PHASE_02B.md`. Preserve all variants
-until author review. Do not begin Phase 03 without author feedback and explicit
-authorization. Consult `docs/ROADMAP.md` for phase boundaries.
+`docs/VISUAL_EXPERIMENTS.md` and `docs/reviews/PHASE_02B.md`. Phase 03 is authorized by the integrated-slice brief. Apply the author's feedback to the longread at the Pages root. Stop for author review before Phase 04.
 
 `docs/NARRATIVE_ARCHITECTURE.md` and `docs/chapters/` own the current narrative
 proposal; the 00B outline in PROJECT_VISION.md is retained as context. Preserve
@@ -58,3 +56,21 @@ The initial React/TypeScript/Vite stack is selected only as the laboratory found
   behavior, and limitations. A build alone is not visual verification.
 - No complete chapters, full solver, final design system, or generic narrative
   infrastructure belongs to 02A. Neutral lab labels do not decide publication language.
+
+## Author requirements for the reader experience
+
+Use approximately 18–22 px for ordinary reading, with comfortable sizes for controls,
+captions, navigation, annotations and mobile reading. Keep all text at full contrast.
+Use space, alignment, proximity and scale for hierarchy. Enlarge or isolate a
+candidate set when the grid becomes dense.
+
+Keep only prose that advances the subject and labels needed to act. Remove
+implementation notes, editorial commentary, status labels, slogans, apologies,
+redundant prompts and repeated rhetorical contrasts. Put verification outside the work.
+
+Use one primary typeface and at most two ordinary weights, with a compatible Japanese
+face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the browser.
+
+Give each chapter a full viewport containing only its Japanese title, beginning
+with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
+Introduce the underlying principle in the prose that follows.

@@ -67,3 +67,21 @@ that change, and whether the same insight transfers to another situation.
 Then assess visual coherence and precision with the same seriousness as the
 logic. Resolve tensions through documented rationale, not by automatically
 prioritizing either spectacle or comprehensiveness.
+
+## Author requirements for the reader experience
+
+Use approximately 18–22 px for ordinary reading, with comfortable sizes for controls,
+captions, navigation, annotations and mobile reading. Keep all text at full contrast.
+Use space, alignment, proximity and scale for hierarchy. Enlarge or isolate a
+candidate set when the grid becomes dense.
+
+Keep only prose that advances the subject and labels needed to act. Remove
+implementation notes, editorial commentary, status labels, slogans, apologies,
+redundant prompts and repeated rhetorical contrasts. Put verification outside the work.
+
+Use one primary typeface and at most two ordinary weights, with a compatible Japanese
+face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the browser.
+
+Give each chapter a full viewport containing only its Japanese title, beginning
+with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
+Introduce the underlying principle in the prose that follows.

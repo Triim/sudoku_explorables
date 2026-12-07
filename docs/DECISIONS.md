@@ -21,7 +21,7 @@ Record author approval and rationale before changing its status.
 | D02 | An authorial educational interactive longread, centered on developing perception and welcoming readers without prior Sudoku enthusiasm. Phase 00B. | The subject is learning to see relationships in the same grid. |
 | D03 | Progress from elementary deductions toward advanced patterns without becoming an encyclopedia or conventional tutorial. Phase 00B. | Depth and narrative purpose take precedence over exhaustive technique coverage. |
 | D04 | Contemporary minimalist editorial direction, informed by Japanese compositional principles rather than decorative stereotypes. Phase 00B. | Artistic grammar should support attention and discovery. |
-| D05 | Japanese-character chapter titles accompanied by meaningful English subtitles. Phase 00B. | Establish the requested chapter-title convention; exact words remain provisional. |
+| D05 | Historical paired-title proposal from Phase 00B, superseded by the Phase 03 author requirements below. | Establish the requested chapter-title convention; exact words remain provisional. |
 | D06 | Mathematical correctness and artistic quality have equal high priority. Phase 00A/00B. | The work should be intellectually satisfying and visually distinctive. |
 | D07 | Exploration, delayed terminology, explained deductions, and independent application; all mathematical examples verifiable. Phase 00B. | Interactions should develop understanding rather than merely advance animation. |
 | D08 | Work in explicit phases; 00B and 01 are documentation/research phases. Phase 00A/00B/01. | Direction and educational evidence precede implementation. |
@@ -163,3 +163,21 @@ judgments, limitations and open decisions. Publication language, final title,
 Japanese pairings, fonts, palette, chapter scope, solver, universal scenes and
 production architecture remain open. Phase 03 is explicitly gated on author
 review and further authorization; successful deployment is not approval.
+
+## Author requirements for the reader experience
+
+Use approximately 18–22 px for ordinary reading, with comfortable sizes for controls,
+captions, navigation, annotations and mobile reading. Keep all text at full contrast.
+Use space, alignment, proximity and scale for hierarchy. Enlarge or isolate a
+candidate set when the grid becomes dense.
+
+Keep only prose that advances the subject and labels needed to act. Remove
+implementation notes, editorial commentary, status labels, slogans, apologies,
+redundant prompts and repeated rhetorical contrasts. Put verification outside the work.
+
+Use one primary typeface and at most two ordinary weights, with a compatible Japanese
+face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the browser.
+
+Give each chapter a full viewport containing only its Japanese title, beginning
+with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
+Introduce the underlying principle in the prose that follows.

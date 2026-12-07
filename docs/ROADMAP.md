@@ -75,7 +75,7 @@ browser verification. Evidence is in [the review record](reviews/PHASE_02A.md).
 
 **Status:** completed as working experiments for author review. See
 [VISUAL_EXPERIMENTS](VISUAL_EXPERIMENTS.md) and [the review record](reviews/PHASE_02B.md).
-No final design direction is approved; Phase 03 remains not started.
+The separate 02B refinement phase is canceled. Apply author feedback in the integrated passage.
 
 - **Objective:** discover visual and interaction approaches that serve the
   learning requirements.
@@ -88,26 +88,15 @@ No final design direction is approved; Phase 03 remains not started.
   legibility and continuity have been assessed; recommended approaches and preserved alternatives
   have recorded rationale; rejection is not required before author review. No optional metaphor is made compulsory by experimentation.
 
-## Phase 03 — Vertical Slice
+## Phase 03 — Integrated vertical slice
 
-**Status:** not started.
+**Status:** authorized for implementation and public review.
 
-- **Objective:** test one coherent passage where narrative, deduction,
-  interaction, and artistic quality work together.
-- **Deliverables:** a bounded working passage, verified examples, an opportunity
-  for independent application where appropriate, reader observations, and a
-  record of technical and editorial constraints discovered.
-- **Dependencies:** an agreed passage from Phase 01 and promising visual
-  approaches from Phase 02B; explicitly bounded prototype tooling and logic.
-- **Exit criteria:** readers can engage with and explain the intended deduction;
-  its mathematics is checkable; the passage exposes remaining usability,
-  accessibility, and production risks. Evidence supports the next architectural
-  decisions rather than merely showing that an animation can run.
-
-**Boundary with Phase 04:** the working assumption is that a slice can use
-limited verified example logic or disposable tooling. It does not require the
-complete solver, a universal scene system, or the final stack. Record any
-choices and whether they should survive the prototype.
+Publish the opening, complete prologue, 間, and the threshold of 借景 as one
+English longread at the existing Pages root. Apply the author's typography,
+legibility, prose and chapter-opening requirements directly in context.
+Verify fixtures, inspect deployed desktop and mobile interactions, and record
+revision-specific review evidence. Phase 04 requires a subsequent author review.
 
 ## Phase 04 — Sudoku Engine & Technical Infrastructure
 
@@ -170,8 +159,7 @@ Later evidence may reopen learning, visual, or technical decisions. Record the
 reason and affected scope instead of treating these phases as irreversible.
 There are no speculative calendar estimates. Phase 01 stops with its documented
 proposal and author-review questions. Phase 02A established the technical
-bootstrap; Phase 02B delivered comparative browser experiments. Phase 03 awaits
-author review and explicit authorization. Before a later visual
+bootstrap; Phase 02B delivered comparative browser experiments. Phase 03 integrates the prologue and first chapter. Before a later visual
 experiment uses a concrete state, validate it under EXAMPLE_REQUIREMENTS;
 explicit conditional schemas remain distinct from real-puzzle fixtures.
 
