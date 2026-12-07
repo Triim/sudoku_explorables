@@ -116,3 +116,20 @@ The workflow already archives all of `artifacts/`; no hosting change is needed.
 Permanent live evidence and its source/viewport metadata are under
 `docs/reviews/phase02b/`. These repository files are not included in Pages output.
 The normal `dist/` publication and source-map restrictions remain unchanged.
+
+## Phase 03 reader slice
+
+The Pages root now loads the integrated longread. The Phase 02B experiment
+catalog and direct experiment-page generation are no longer part of the reader
+path. Existing experiment components and their checked fixture code remain
+development history, not a production solver or scene framework. The longread
+uses the local DM Sans and Japanese title-font subset, native scrolling, and
+small directly scoped interaction logic. It calculates peer candidates and
+single deductions for the examples only.
+
+`e2e/reader.spec.ts` reviews the entire journey at 1440×900 and 390×844,
+including the introductory placement, clue removal, candidate witness,
+single placements, practice feedback, fonts, and horizontal overflow. It saves
+viewport screenshots and 32 frames during a continuous scroll at each size.
+See [the Phase 03 review](reviews/PHASE_03.md) for the collected evidence and
+its limitations. Phase 04 remains responsible for broader technical foundations.

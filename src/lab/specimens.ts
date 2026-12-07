@@ -13,8 +13,31 @@ export function witnesses(grid: readonly number[], cell: number, digit: number):
   return grid.flatMap((v, i) => v === digit && arePeers(cell, i) ? [i] : [])
 }
 export function coordinate(i: number): string { return `r${Math.floor(i / 9) + 1}c${i % 9 + 1}` }
+export type SingleReason = { kind: 'cell'; digit: number } | { kind: 'unit'; digit: number; unit: string }
+export function forcedSingles(grid: readonly number[]): Map<number, SingleReason> {
+  const found = new Map<number, SingleReason>()
+  for (let i = 0; i < 81; i++) {
+    if (!grid[i] && candidates(grid, i).length === 1) found.set(i, { kind: 'cell', digit: candidates(grid, i)[0]! })
+  }
+  const units = [
+    ...Array.from({ length: 9 }, (_, r) => ({ name: `row ${r + 1}`, cells: Array.from({ length: 9 }, (_, c) => r * 9 + c) })),
+    ...Array.from({ length: 9 }, (_, c) => ({ name: `column ${c + 1}`, cells: Array.from({ length: 9 }, (_, r) => r * 9 + c) })),
+    ...Array.from({ length: 9 }, (_, b) => ({ name: `box ${Math.floor(b / 3) + 1},${b % 3 + 1}`, cells: Array.from({ length: 9 }, (_, j) => Math.floor(b / 3) * 27 + b % 3 * 3 + Math.floor(j / 3) * 9 + j % 3) })),
+  ]
+  for (const unit of units) for (let digit = 1; digit <= 9; digit++) {
+    const locations = unit.cells.filter(i => !grid[i] && candidates(grid, i).includes(digit))
+    if (locations.length === 1 && !found.has(locations[0]!)) found.set(locations[0]!, { kind: 'unit', digit, unit: unit.name })
+  }
+  return found
+}
 export const HIDDEN_GRID = INITIAL_GRID
 export const HIDDEN_TARGET = 32
+// EX-N03-PHASE03: a fresh partial state for independent single deductions.
+// It is a clue subset of the checked completion; no solving path is asserted.
+export const PRACTICE_GRID = '003000010400000000005900004032050080000007000741300620000005000000009040000800050'.split('').map(Number)
+// EX-P02-PHASE03: a consistent 4×4 orientation puzzle using 2×2 boxes.
+export const MINI_GRID = [1,0,0,4,0,4,1,0,0,1,0,3,4,0,0,1]
+export const MINI_COMPLETION = [1,2,3,4,3,4,1,2,2,1,4,3,4,3,2,1]
 // EX-F01-SCHEMA: conditional one-digit support; never claimed as a full puzzle.
 export const FISH_CORNERS = [11, 16, 56, 61] // r2/r7 × c3/c8
 export const FISH_TARGETS = [29, 43, 74]

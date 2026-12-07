@@ -12,6 +12,7 @@ export default defineConfig({
       ? `https://triim.github.io/sudoku_explorables/previews/${process.env.PREVIEW_BRANCH.slice('preview/'.length)}/`
       : 'http://127.0.0.1:4173/sudoku_explorables/'),
     browserName: 'chromium',
+    launchOptions: process.env.PW_CHROME_PATH ? { executablePath: process.env.PW_CHROME_PATH } : undefined,
     trace: 'retain-on-failure',
   },
   projects: [

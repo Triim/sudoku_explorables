@@ -98,6 +98,10 @@ legibility, prose and chapter-opening requirements directly in context.
 Verify fixtures, inspect deployed desktop and mobile interactions, and record
 revision-specific review evidence. Phase 04 requires a subsequent author review.
 
+Phase 02B is complete. Its separate refinement phase is canceled; no further
+round of isolated visual experiments is planned. Apply confirmed author
+feedback inside this integrated slice.
+
 ## Phase 04 — Sudoku Engine & Technical Infrastructure
 
 **Status:** not started.
@@ -159,8 +163,8 @@ Later evidence may reopen learning, visual, or technical decisions. Record the
 reason and affected scope instead of treating these phases as irreversible.
 There are no speculative calendar estimates. Phase 01 stops with its documented
 proposal and author-review questions. Phase 02A established the technical
-bootstrap; Phase 02B delivered comparative browser experiments. Phase 03 integrates the prologue and first chapter. Before a later visual
-experiment uses a concrete state, validate it under EXAMPLE_REQUIREMENTS;
+bootstrap; Phase 02B delivered comparative browser experiments. Phase 03 integrates the prologue and first chapter. Before any later prototype
+uses a concrete state, validate it under EXAMPLE_REQUIREMENTS;
 explicit conditional schemas remain distinct from real-puzzle fixtures.
 
 

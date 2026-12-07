@@ -9,19 +9,19 @@ relationships, and constraints in a grid that initially appears to contain only
 numbers. The artistic direction combines contemporary minimalist editorial
 design with inspiration from Japanese compositional principles.
 
-Phases 00A, 00B, 01, 02A, and 02B are complete. The React/TypeScript/Vite
-Visual Laboratory contains five families of working experiments, deployed
-through GitHub Actions → GitHub Pages and verified in desktop/mobile browsers.
-The learning architecture remains a proposal. Final language, typography,
-palette, and chapter scope remain open. Phase 03 awaits author review and
-explicit authorization.
+Phases 00A, 00B, 01, 02A, and 02B are complete. Phase 03 builds the opening,
+prologue, and first chapter into one reader-facing longread at the Pages root.
+Phase 02B's laboratory remains a development checkpoint, not an approved visual
+direction. Its separate refinement phase is canceled. Phase 04 waits for author
+review of the integrated slice.
 
 Public review: **https://triim.github.io/sudoku_explorables/**
 
-The repository is public by the author’s explicit instruction. This is a visual review environment, not the
-finished longread. Start with the [experiment index](docs/VISUAL_EXPERIMENTS.md)
-and [screenshots and recordings](docs/reviews/phase02b/README.md). The original
-bootstrap remains available as the [interactive grid](https://triim.github.io/sudoku_explorables/experiments/grid-smoke/).
+The repository is public by the author’s explicit instruction. The public root
+is the continuous longread; no experiment selector appears in the reader journey.
+The lab's alternatives and evidence remain documented in
+[visual experiments](docs/VISUAL_EXPERIMENTS.md) and its
+[Phase 02B review](docs/reviews/PHASE_02B.md).
 
 ## Development
 
@@ -36,16 +36,18 @@ npm run check
 Open the printed local URL with `/sudoku_explorables/`. After `npm run build`,
 `npm run preview` serves the production output. See the [technical foundation](docs/TECHNICAL_FOUNDATION.md)
 for browser checks and adding experiments, and [deployment](docs/DEPLOYMENT.md)
-for main/branch review URLs and privacy requirements.
+for main/branch review URLs and privacy requirements. The Phase 03 review
+captures and mathematical audit are documented in `docs/reviews/PHASE_03.md`.
 
 ## Documentation
 
 | Document | Purpose |
 | --- | --- |
-| [Technical foundation](docs/TECHNICAL_FOUNDATION.md) | Stack, local commands, experiments, and verification. |
-| [Deployment](docs/DEPLOYMENT.md) | GitHub Pages, branch previews, and privacy. |
+| [Technical foundation](docs/TECHNICAL_FOUNDATION.md) | Stack, local commands, and verification boundaries. |
+| [Deployment](docs/DEPLOYMENT.md) | GitHub Pages publication and branch previews. |
 | [Visual experiments](docs/VISUAL_EXPERIMENTS.md) | Every direct alternative, observations, recommendations and open decisions. |
 | [Phase 02B review](docs/reviews/PHASE_02B.md) | Mathematical/browser verification and permanent visual evidence. |
+| [Phase 03 review](docs/reviews/PHASE_03.md) | Integrated longread, fixture checks, screenshots, and deployment evidence. |
 | [Phase 02A review](docs/reviews/PHASE_02A.md) | Verification results and review evidence. |
 | [AGENTS.md](AGENTS.md) | Repository rules and phase boundaries. |
 | [Project vision](docs/PROJECT_VISION.md) | Central promise and the original Phase 00B outline. |

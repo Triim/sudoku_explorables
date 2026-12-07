@@ -87,3 +87,16 @@ face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the
 Give each chapter a full viewport containing only its Japanese title, beginning
 with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
 Introduce the underlying principle in the prose that follows.
+
+These are confirmed author requirements, superseding experimental treatments:
+all text stays fully legible, with ordinary reading text around 18–22 px and
+comfortable mobile sizing. Do not make captions, controls, navigation, candidate
+annotations, or secondary information small or faded. If candidates crowd a
+diagram, change the representation or isolate the set. Use one primary
+typeface and no more than two ordinary weights, with a compatible Japanese face;
+inspect the actual computed fonts and fallbacks. Do not use prose as decoration:
+remove meta-comments, implementation or editorial notes, status labels,
+apologies, redundant prompts, slogans, and repeated ideas. A chapter threshold
+contains only its Japanese character group; meaning belongs in the prose that
+follows. Typography, spacing, asymmetry, geometry, subtle surface, and continuity
+carry the composition without ornamental Japanese imagery or a universal layout.

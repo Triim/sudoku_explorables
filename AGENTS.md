@@ -24,6 +24,10 @@ GitHub Pages review deployment are browser-verified. Phase 02B is complete as
 comparative working experiments with live desktop/mobile evidence. Consult
 `docs/VISUAL_EXPERIMENTS.md` and `docs/reviews/PHASE_02B.md`. Phase 03 is authorized by the integrated-slice brief. Apply the author's feedback to the longread at the Pages root. Stop for author review before Phase 04.
 
+Phase 02B is complete; its separate refinement phase is canceled. Do not start
+another isolated visual-experiment round. Complete the authorized Phase 03
+integrated passage and its review evidence, then stop for author review.
+
 `docs/NARRATIVE_ARCHITECTURE.md` and `docs/chapters/` own the current narrative
 proposal; the 00B outline in PROJECT_VISION.md is retained as context. Preserve
 chapter/beat/example IDs across revisions. Validate any concrete puzzle state

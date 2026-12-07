@@ -85,3 +85,21 @@ face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the
 Give each chapter a full viewport containing only its Japanese title, beginning
 with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
 Introduce the underlying principle in the prose that follows.
+
+These are confirmed requirements for Phase 03 and later reader-facing work:
+
+- No small, faded, low-contrast, or visually diminished text. Ordinary reading
+  text should be approximately 18–22 px and comfortable on mobile. Mathematical
+  candidates remain legible; simplify or enlarge a dense representation.
+- Remove meta-commentary, technical/editorial annotations, experimental labels,
+  apologies, redundant clarifications, slogans, unnecessary instructions, and
+  repetition. Each visible phrase must teach, orient an essential interaction,
+  or contribute necessary sourced context.
+- Use one primary typeface, at most two ordinary weights, and a compatible
+  Japanese face where needed. Check computed fonts and fallback behavior.
+- Begin each chapter with a full-viewport composition containing only its
+  Japanese character or character group. For this slice: 間, then 借景.
+- Let the passage read as one continuous journey. Preserve native scrolling and
+  reader agency; change layout when the material calls for a different view.
+- Ground historical and mathematical claims in the project's verified
+  references. Keep technical verification outside the reader-facing narrative.

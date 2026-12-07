@@ -8,13 +8,12 @@ Do not configure another provider or alter external projects.
 
 - Repository: public `Triim/sudoku_explorables`, per the author’s final visibility correction.
 - Stable public review URL: <https://triim.github.io/sudoku_explorables/>.
-- Grid: <https://triim.github.io/sudoku_explorables/experiments/grid-smoke/>.
+- Reader experience: <https://triim.github.io/sudoku_explorables/>.
 - Vite base: `/sudoku_explorables/`.
 - Pages source: GitHub Actions (`build_type: workflow`). HTTPS is enforced.
 
-This is the development/review site. It is not publication of a completed
-longread, nor approval of the learning architecture or final visual identity.
-Both the site and source repository are public. The author’s later explicit
+The Pages root serves the integrated Phase 03 reader experience. Both the site
+and source repository are public. The author’s later explicit
 "публичный репо" instruction supersedes the original private-repository condition.
 No ChatGPT GitHub repository access is requested or granted by this workflow.
 
@@ -30,7 +29,8 @@ The publication job always checks out `main` for the stable root. The helper
 `scripts/build-pages.mjs` also builds opt-in preview branches into independent
 subdirectories. Publication is serialized to avoid concurrent site replacements.
 After deployment, the browser job visits the actual public main URL and, for
-preview-triggered runs, the branch URL as well. It saves PNGs
+preview-triggered runs, the branch URL as well. The main review validates the
+longread and saves PNGs
 in a `browser-review-<workflow-commit>` Actions artifact. Check all jobs: a
 successful deployment followed by a failed browser job is not verified work.
 

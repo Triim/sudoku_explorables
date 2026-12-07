@@ -161,8 +161,8 @@ requirements; the roadmap's outdated deliverable wording has been corrected.
 [VISUAL_EXPERIMENTS](VISUAL_EXPERIMENTS.md) records observations separately from
 judgments, limitations and open decisions. Publication language, final title,
 Japanese pairings, fonts, palette, chapter scope, solver, universal scenes and
-production architecture remain open. Phase 03 is explicitly gated on author
-review and further authorization; successful deployment is not approval.
+production architecture remain open. The integrated Phase 03 slice is now
+authorized by its own brief; completing it does not approve any 02B variant.
 
 ## Author requirements for the reader experience
 
@@ -181,3 +181,31 @@ face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the
 Give each chapter a full viewport containing only its Japanese title, beginning
 with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
 Introduce the underlying principle in the prose that follows.
+
+These requirements are confirmed and govern Phase 03 implementation. No small,
+faded, low-contrast, or visually diminished text is allowed, including captions,
+controls, navigation, annotations, candidates, and secondary information.
+Ordinary prose is approximately 18–22 px with comfortable mobile sizing; dense
+candidate displays must be redesigned or enlarged. Remove unnecessary
+reader-facing text, including meta-comments, technical/editorial notes,
+experimental labels, apologies, redundant clarifications, promotional or
+decorative copy, instructions that are not needed to act, and repeated ideas.
+Use one primary typeface and at most two ordinary weights, plus a compatible
+Japanese face when needed; audit rendered fonts and fallbacks. Chapter openings
+are full-viewport compositions of the Japanese character group alone, beginning
+with 間 and followed by 借景. Spacing, alignment, proximity, meaningful scale,
+and composition establish hierarchy at full contrast.
+
+## Phase 03 integrated-slice decisions
+
+| ID | Decision and authority | Rationale and limits |
+| --- | --- | --- |
+| D13 | The Pages root is the reader-facing continuous longread: opening, prologue, 間, and the threshold of 借景. Phase 03 brief. | The visual laboratory is removed from the primary reader path; its source remains available in Git history and direct source files. Phase 04 awaits author review. |
+| D14 | Use a directly manipulable 4×4 encounter, then the checked 17-clue specimen, checked single examples, and a fresh practice state. | Interaction follows the narrative: constraints first, then uniqueness, then local candidate reasoning. No full Sudoku engine is implied. |
+| D15 | Provisional publication treatment is an English working longread titled “What a grid can tell us,” using local DM Sans and Noto Sans JP assets. | Reversible for the slice; not a final publication title or language decision. Two ordinary weights maximum; validate computed fonts in the browser. |
+| D16 | The integrated composition uses native scroll, distinct inline, full-width, and typographic chapter scenes, and a quiet paper palette. | A slice-level art direction selected for this coherent passage; does not approve any 02B variant or prescribe a universal layout. |
+| D17 | The author's mandatory legibility, text, typography, and chapter-opening requirements override all prior experimental decisions. | Confirmed in the Phase 03 brief; recorded here and in AGENTS, DESIGN_PRINCIPLES, and ART_DIRECTION. |
+
+The Phase 02B refinement phase is canceled. Phase 02B remains completed as a
+laboratory checkpoint, not an approved visual direction. The Phase 03 brief
+authorizes direct application of the author's feedback to an integrated work.
