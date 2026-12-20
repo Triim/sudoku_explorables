@@ -82,9 +82,9 @@ redundant prompts and repeated rhetorical contrasts. Put verification outside th
 Use one primary typeface and at most two ordinary weights, with a compatible Japanese
 face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the browser.
 
-Give each chapter a full viewport containing only its Japanese title, beginning
-with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
-Introduce the underlying principle in the prose that follows.
+Give each chapter a full viewport containing only a Japanese character or
+principle name. Phase 03R opens with 間. Omit numbers, translations, subtitles,
+captions and eyebrows. The prose can express the principle through the subject.
 
 These are confirmed requirements for Phase 03 and later reader-facing work:
 

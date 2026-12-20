@@ -117,19 +117,16 @@ Permanent live evidence and its source/viewport metadata are under
 `docs/reviews/phase02b/`. These repository files are not included in Pages output.
 The normal `dist/` publication and source-map restrictions remain unchanged.
 
-## Phase 03 reader slice
+## Reader at the Pages root
 
-The Pages root now loads the integrated longread. The Phase 02B experiment
-catalog and direct experiment-page generation are no longer part of the reader
-path. Existing experiment components and their checked fixture code remain
-development history, not a production solver or scene framework. The longread
-uses the local DM Sans and Japanese title-font subset, native scrolling, and
-small directly scoped interaction logic. It calculates peer candidates and
-single deductions for the examples only.
+Phase 03R replaces the Phase 03 longread at `2077328`. The current reader
+uses local React state, CSS transitions with a reduced-motion mode, native
+scroll, and self-hosted Literata and Noto Sans JP. The small example derives
+row choices and conflict witnesses from the displayed clues.
 
-`e2e/reader.spec.ts` reviews the entire journey at 1440×900 and 390×844,
-including the introductory placement, clue removal, candidate witness,
-single placements, practice feedback, fonts, and horizontal overflow. It saves
-viewport screenshots and 32 frames during a continuous scroll at each size.
-See [the Phase 03 review](reviews/PHASE_03.md) for the collected evidence and
-its limitations. Phase 04 remains responsible for broader technical foundations.
+`e2e/reader.spec.ts` checks the introductory attempts, hover, keyboard and
+touch highlights, staged reveals, reversibility, reduced motion, and the rows,
+columns and boxes of the final 4×4. It captures the opening, separator, row,
+crossing and board at 1440×900 and 390×844 in `artifacts/phase03r/`, or in
+`ARTIFACT_DIR` when set. Supply `EXPECTED_COMMIT` with `PREVIEW_URL` to verify
+the source identity of a Pages deployment.

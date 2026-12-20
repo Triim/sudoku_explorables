@@ -70,8 +70,23 @@ Specific metaphors and transformations live in
 [CREATIVE_IDEAS.md](CREATIVE_IDEAS.md). In particular, a grid-to-rock-garden
 transformation is optional: no placement, recurrence, or inclusion is decided.
 
+## Phase 03R composition
+
+The cover shows an empty square at the meeting of two lines. Their geometry
+returns at working scale when a column crosses the row. The open space above
+and below the row leaves room for the column and the rest of the board. The
+long line appears first, and the cells open out from their intersection.
+A repeated digit pulses at its location, so the reader can see which neighbour
+rules it out. The title field and 間 use opposite alignments. The first exercise
+ends at the right margin, then the intersection settles lower and farther left.
+
+Use the locally served Literata for Cyrillic, prose and digits. 間 uses the
+existing Noto Sans JP subset. The opening uses a single ordinary weight.
+
 ## Author requirements for the reader experience
 
+Small, faded, or low-contrast text is prohibited across the entire reader
+experience, including captions, controls, candidates, and mobile.
 Use approximately 18–22 px for ordinary reading, with comfortable sizes for controls,
 captions, navigation, annotations and mobile reading. Keep all text at full contrast.
 Use space, alignment, proximity and scale for hierarchy. Enlarge or isolate a
@@ -84,8 +99,7 @@ redundant prompts and repeated rhetorical contrasts. Put verification outside th
 Use one primary typeface and at most two ordinary weights, with a compatible Japanese
 face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the browser.
 
-Give each chapter a full viewport containing only its Japanese title, beginning
-with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
+Give each chapter a full viewport containing only a Japanese character or principle name. The opening uses 間. Omit numbers, translations, subtitles, captions and eyebrows.
 Introduce the underlying principle in the prose that follows.
 
 These are confirmed author requirements, superseding experimental treatments:

@@ -209,3 +209,11 @@ and composition establish hierarchy at full contrast.
 The Phase 02B refinement phase is canceled. Phase 02B remains completed as a
 laboratory checkpoint, not an approved visual direction. The Phase 03 brief
 authorizes direct application of the author's feedback to an integrated work.
+
+## Phase 03R creative reset
+
+| ID | Decision and authority | Rationale and limits |
+| --- | --- | --- |
+| D18 | Russian is the primary working language for reader content. Phase 03R brief. | English adaptation is deferred. This supersedes the English treatment in D15. |
+| D19 | The reader moves from a single row to intersecting rules before seeing a full grid. Phase 03R brief. | Depth and pace take precedence over the coverage in D14. The longer curriculum stays in the chapter proposals. |
+| D20 | 間 is the sole chapter separator in this opening. The intersection stays anchored through the expanding board. | Full-viewport Japanese-only separators and legibility requirements continue across the project. Later chapters are outside Phase 03R. |

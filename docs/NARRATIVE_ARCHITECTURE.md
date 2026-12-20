@@ -1,5 +1,18 @@
 # Narrative architecture
 
+## Current reader path · Phase 03R
+
+The opening assumes no knowledge of Sudoku. The full-screen 間 marks the entry
+into a slow encounter with one empty cell. The reader fills a three-cell row
+from 1–3, then sees the same arrangement with a fourth cell. In that wider row
+two values are possible. A column appears at the selected cell and rules out
+one value. The intersection stays in place as a completed 4×4 grid grows around
+it. Only then does the text introduce boxes and the rules of ordinary Sudoku.
+
+The chapter proposal below preserves the longer project arc and its beat IDs.
+History, the 17-clue example, and named techniques are outside this opening.
+
+
 Purpose: own the current Phase 01 chapter proposal and its continuity. The
 Phase 00B outline is preserved as historical context in PROJECT_VISION.md;
 this document and the chapter files now own the developed proposal. All titles,

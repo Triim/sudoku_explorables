@@ -102,6 +102,14 @@ Phase 02B is complete. Its separate refinement phase is canceled; no further
 round of isolated visual experiments is planned. Apply confirmed author
 feedback inside this integrated slice.
 
+## Phase 03R — Creative reset of the opening
+
+Replace the Phase 03 reader path with one Russian-language opening for a
+first-time player. Review the first few minutes at the Pages root. Verify the
+small examples, responsive composition, linked highlights, and reversible
+movement. History, clue counts, and named solving techniques stay in the broader
+project plan. Author review closes this phase before Phase 04 can start.
+
 ## Phase 04 — Sudoku Engine & Technical Infrastructure
 
 **Status:** not started.

@@ -17,16 +17,12 @@
 
 ## Current phase
 
-Phases 00A, 00B, and 01 are complete. Phase 01 delivered a learning and narrative
-proposal, storyboards, research, and a verified mathematical specimen. Its
-proposals are not a finalized curriculum. Phase 02A is complete: the frontend and
-GitHub Pages review deployment are browser-verified. Phase 02B is complete as
-comparative working experiments with live desktop/mobile evidence. Consult
-`docs/VISUAL_EXPERIMENTS.md` and `docs/reviews/PHASE_02B.md`. Phase 03 is authorized by the integrated-slice brief. Apply the author's feedback to the longread at the Pages root. Stop for author review before Phase 04.
-
-Phase 02B is complete; its separate refinement phase is canceled. Do not start
-another isolated visual-experiment round. Complete the authorized Phase 03
-integrated passage and its review evidence, then stop for author review.
+Phases 00A–03 are historical checkpoints. Phase 03R authorizes a creative
+reset of the first 3–5 minutes at the Pages root. Assume the reader has never
+played Sudoku. Build each relationship through observation and interaction,
+allowing time to explore it before introducing the next. Russian is the primary
+language for reader content during development. English adaptation is deferred.
+Stop for author review before any later phase.
 
 `docs/NARRATIVE_ARCHITECTURE.md` and `docs/chapters/` own the current narrative
 proposal; the 00B outline in PROJECT_VISION.md is retained as context. Preserve
@@ -53,7 +49,7 @@ The initial React/TypeScript/Vite stack is selected only as the laboratory found
 - Publish only built `dist/`. Never publish internal docs, source maps, credentials,
   or the repository checkout. Do not modify external hosting projects or Yahtzee.
 - Read docs/TECHNICAL_FOUNDATION.md and docs/DEPLOYMENT.md before frontend work.
-  Add experiments through the catalog and independent component files.
+  Keep Phase 03R integrated into the reader at the Pages root.
 - Run `npm run check`. For substantial visual changes, additionally verify the
   deployed URL with `npm run test:browser`, inspect real 1440×900 and 390×844
   screenshots, and report the exact source commit, review URL, ready-to-review
@@ -63,8 +59,9 @@ The initial React/TypeScript/Vite stack is selected only as the laboratory found
 
 ## Author requirements for the reader experience
 
-Use approximately 18–22 px for ordinary reading, with comfortable sizes for controls,
-captions, navigation, annotations and mobile reading. Keep all text at full contrast.
+Use approximately 18–22 px for ordinary reading. Small, faded, or low-contrast text is
+prohibited everywhere, including controls, captions, navigation, candidates, and mobile.
+Give necessary information a comfortable size and full contrast. Remove redundant text.
 Use space, alignment, proximity and scale for hierarchy. Enlarge or isolate a
 candidate set when the grid becomes dense.
 
@@ -75,6 +72,10 @@ redundant prompts and repeated rhetorical contrasts. Put verification outside th
 Use one primary typeface and at most two ordinary weights, with a compatible Japanese
 face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the browser.
 
-Give each chapter a full viewport containing only its Japanese title, beginning
-with 間 and then 借景. Omit numbers, translations, subtitles, captions and eyebrows.
-Introduce the underlying principle in the prose that follows.
+Give each chapter a full viewport containing only its Japanese character or principle name.
+Phase 03R opens with 間. Omit numbers, translations, subtitles, captions and eyebrows.
+The prose that follows can express the principle through the subject.
+
+Use ordinary language for cells and groups. Where the connection helps, link the
+wording to the figure with hover, keyboard focus, and tap. Give related movement
+a clear visual cause, preserve native scrolling, and support reduced motion.
