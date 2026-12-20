@@ -1,17 +1,19 @@
 # Narrative architecture
 
-## Current reader path · Phase 03R
+## Current reader path · Phase 03S
 
-The opening assumes no knowledge of Sudoku. The full-screen 間 marks the entry
-into a slow encounter with one empty cell. The reader fills a three-cell row
-from 1–3, then sees the same arrangement with a fourth cell. In that wider row
-two values are possible. A column appears at the selected cell and rules out
-one value. The intersection stays in place as a completed 4×4 grid grows around
-it. Only then does the text introduce boxes and the rules of ordinary Sudoku.
+The opening assumes no prior knowledge. A row of three grows into an intersection
+and then a small grid. The reader completes a 4×4, exchanges digits for letters
+and approaches the 9×9 used in the print episode. A single illustrated plate
+changes as the story moves through the Dell magazine, Nikoli and The Times.
+Counting filled grids leads to the clue-removal investigation.
 
-The chapter proposal below preserves the longer project arc and its beat IDs.
-History, the 17-clue example, and named techniques are outside this opening.
+The full-screen 間 marks a change of attention. The reader moves through the
+centre cell's row, column and box, then turns the question around and searches a
+row for a place for 1. The technical terms follow each deduction. A complete
+reversible practice puzzle applies both views before the threshold of 借景.
 
+The proposal below retains the longer arc and the stable beat IDs.
 
 Purpose: own the current Phase 01 chapter proposal and its continuity. The
 Phase 00B outline is preserved as historical context in PROJECT_VISION.md;

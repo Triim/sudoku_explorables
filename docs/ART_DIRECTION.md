@@ -83,6 +83,21 @@ ends at the right margin, then the intersection settles lower and farther left.
 Use the locally served Literata for Cyrillic, prose and digits. 間 uses the
 existing Noto Sans JP subset. The opening uses a single ordinary weight.
 
+## Phase 03S continuation
+
+Carry the opening's palette and face through the prologue and 間. The pale field
+at the first intersection returns through a gradient into paper. Later scenes
+use a shared paper ground, with alternating axes of alignment and variable gaps.
+The print scene holds one grid in view while the three passages scroll past.
+Its typography, scale, placement and clue symmetry change with the publication.
+It is an original diagram of shifting print layouts.
+
+The known 17-clue grid returns in 間 with the reader's attention on one row.
+The initial candidate list sits outside the board at reading scale. Each check
+of a unit marks exclusions there, and an inspected digit points back to the
+concrete neighbour that rules it out. A placed digit changes the nearby cells
+whose candidate set has genuinely shrunk.
+
 ## Author requirements for the reader experience
 
 Small, faded, or low-contrast text is prohibited across the entire reader
@@ -99,7 +114,7 @@ redundant prompts and repeated rhetorical contrasts. Put verification outside th
 Use one primary typeface and at most two ordinary weights, with a compatible Japanese
 face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the browser.
 
-Give each chapter a full viewport containing only a Japanese character or principle name. The opening uses 間. Omit numbers, translations, subtitles, captions and eyebrows.
+Give each chapter a full viewport containing only a Japanese character or principle name. The first chapter uses 間 and the closing threshold uses 借景. Omit numbers, translations, subtitles, captions and eyebrows.
 Introduce the underlying principle in the prose that follows.
 
 These are confirmed author requirements, superseding experimental treatments:

@@ -9,10 +9,11 @@ relationships, and constraints in a grid that initially appears to contain only
 numbers. The artistic direction combines contemporary minimalist editorial
 design with inspiration from Japanese compositional principles.
 
-Phase 03R replaces the original opening with a Russian-language passage for
-first-time players. One empty cell grows into a row, an intersection, and then
-a small Sudoku grid. The Phase 03 slice is preserved at commit `2077328`.
-Further chapters await author review.
+Phase 03S publishes the Russian prologue and 間 chapter for first-time
+players. The prologue grows from one empty cell to a playable 4×4, print history
+and an investigation of the 17-clue minimum. 間 follows candidate elimination
+through both types of single, then lets the reader finish a fresh puzzle.
+The Phase 03R opening is preserved at `2bac541`. Further chapters await review.
 
 Public review: **https://triim.github.io/sudoku_explorables/**
 

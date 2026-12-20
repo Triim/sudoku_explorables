@@ -119,14 +119,16 @@ The normal `dist/` publication and source-map restrictions remain unchanged.
 
 ## Reader at the Pages root
 
-Phase 03R replaces the Phase 03 longread at `2077328`. The current reader
-uses local React state, CSS transitions with a reduced-motion mode, native
-scroll, and self-hosted Literata and Noto Sans JP. The small example derives
-row choices and conflict witnesses from the displayed clues.
+Phase 03S continues the opening at `2bac541`. The reader uses local React state,
+CSS transitions with a reduced-motion mode, native scroll, and self-hosted
+Literata and Noto Sans JP. The print scene uses an intersection observer to
+change one sticky figure. The practice controls derive candidates from placed
+peers, check singles, and retain every accepted placement for undo.
 
-`e2e/reader.spec.ts` checks the introductory attempts, hover, keyboard and
-touch highlights, staged reveals, reversibility, reduced motion, and the rows,
-columns and boxes of the final 4×4. It captures the opening, separator, row,
-crossing and board at 1440×900 and 390×844 in `artifacts/phase03r/`, or in
-`ARTIFACT_DIR` when set. Supply `EXPECTED_COMMIT` with `PREVIEW_URL` to verify
-the source identity of a Pages deployment.
+`src/reader/logic.test.ts` independently enumerates the concrete puzzles and
+checks the 17-clue result, both post-removal witnesses, candidate provenance,
+singles and a complete solve on each 4×4. `e2e/reader.spec.ts` exercises both
+sections at 1440×900 and 390×844, including hover, keyboard and touch, reversible
+moves, history, completion comparisons and reduced motion. Captures go to
+`artifacts/phase03s/` or `ARTIFACT_DIR`. Supply `EXPECTED_COMMIT` with
+`PREVIEW_URL` to verify the source identity of a Pages deployment.

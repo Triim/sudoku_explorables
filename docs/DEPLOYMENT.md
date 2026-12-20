@@ -12,7 +12,7 @@ Do not configure another provider or alter external projects.
 - Vite base: `/sudoku_explorables/`.
 - Pages source: GitHub Actions (`build_type: workflow`). HTTPS is enforced.
 
-The Pages root serves the integrated Phase 03R opening. Both the site
+The Pages root serves the integrated Phase 03S prologue and 間 chapter. Both the site
 and source repository are public. The author’s later explicit
 "публичный репо" instruction supersedes the original private-repository condition.
 No ChatGPT GitHub repository access is requested or granted by this workflow.

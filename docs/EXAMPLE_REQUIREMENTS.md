@@ -131,3 +131,34 @@ certificates check their structure, candidates, witnesses, inference and
 counterfactuals. This does not select all future practice states or certify a
 real-puzzle embedding of the fish schema. The original EX-P04 uniqueness was
 also rechecked by exhaustive enumeration.
+
+## Phase 03S reader selections
+
+- EX-P01 uses the checked completed 4×4 with the reversible mapping 1–4 → А–Г.
+  EX-P02 uses the Phase 03 clue subset `1004041001034001`. Its 2×2 boxes,
+  unique completion and singles path are now checked by the reader tests.
+- EX-P03 reflects occupied positions through the centre of the 9×9 print
+  diagram and fills the reflected positions with values from the same
+  completion. The diagram demonstrates a layout convention.
+- EX-P04 uses the original puzzle and completion plus Witness A. Both completed
+  grids respect all 16 remaining clues. They differ in 53 cells and show 1 and
+  7 in the removed clue's position respectively.
+- EX-N01 adapts the Phase 02B teaching state by clearing indices 37 and 76 and
+  restoring the completion's 3 at index 48 (zero-based). The centre allows
+  {3,4,6} after the row, {3,4} after the column and {4} after the square.
+  Every loss after writing 4 is recomputed from placed peers.
+- EX-N02 returns to the original EX-P04 clues. In the fourth row the sole
+  location for 1 has candidates {1,2,3,8}. The reader can inspect conflicting
+  clues from the entire grid.
+- EX-N03 for the standalone 4×4 application uses `0230301021000000`, a clue
+  subset of EX-P02's completion. In the first row the first cell allows {1,4},
+  but it is the only place for 1 in that row. The choice of 4 is the near-miss.
+  The two 4×4 practice examples each have exactly one completion and can be
+  finished by singles. The earlier 9×9 EX-N03 record remains historical.
+
+The initial states contain only givens and no prior eliminations. Candidate sets
+are computed on demand so undo reconstructs every earlier candidate set.
+`src/reader/logic.test.ts` checks the premises against these exact fixtures and
+counts completions using independent row, column, and box occupancy sets.
+It stops after two solutions for an ambiguity claim and exhausts the search
+for uniqueness.

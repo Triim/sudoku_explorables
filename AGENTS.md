@@ -17,12 +17,11 @@
 
 ## Current phase
 
-Phases 00A–03 are historical checkpoints. Phase 03R authorizes a creative
-reset of the first 3–5 minutes at the Pages root. Assume the reader has never
-played Sudoku. Build each relationship through observation and interaction,
-allowing time to explore it before introducing the next. Russian is the primary
-language for reader content during development. English adaptation is deferred.
-Stop for author review before any later phase.
+Phase 03S continues the Phase 03R Russian opening (`2bac541`) through the
+complete prologue and 間. Assume the reader has never played Sudoku. Give each
+relationship room for observation and interaction. Russian remains the working
+language for reader content. English adaptation is deferred. End at the threshold
+of 借景 and stop for author review before any later phase.
 
 `docs/NARRATIVE_ARCHITECTURE.md` and `docs/chapters/` own the current narrative
 proposal; the 00B outline in PROJECT_VISION.md is retained as context. Preserve
@@ -49,7 +48,7 @@ The initial React/TypeScript/Vite stack is selected only as the laboratory found
 - Publish only built `dist/`. Never publish internal docs, source maps, credentials,
   or the repository checkout. Do not modify external hosting projects or Yahtzee.
 - Read docs/TECHNICAL_FOUNDATION.md and docs/DEPLOYMENT.md before frontend work.
-  Keep Phase 03R integrated into the reader at the Pages root.
+  Keep the prologue and 間 integrated into the reader at the Pages root.
 - Run `npm run check`. For substantial visual changes, additionally verify the
   deployed URL with `npm run test:browser`, inspect real 1440×900 and 390×844
   screenshots, and report the exact source commit, review URL, ready-to-review
@@ -73,7 +72,7 @@ Use one primary typeface and at most two ordinary weights, with a compatible Jap
 face and coherent mathematical glyphs. Audit rendered fonts and fallbacks in the browser.
 
 Give each chapter a full viewport containing only its Japanese character or principle name.
-Phase 03R opens with 間. Omit numbers, translations, subtitles, captions and eyebrows.
+Phase 03S uses 間 for the first chapter and 借景 as the closing threshold. Omit numbers, translations, subtitles, captions and eyebrows.
 The prose that follows can express the principle through the subject.
 
 Use ordinary language for cells and groups. Where the connection helps, link the

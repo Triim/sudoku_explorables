@@ -110,6 +110,18 @@ small examples, responsive composition, linked highlights, and reversible
 movement. History, clue counts, and named solving techniques stay in the broader
 project plan. Author review closes this phase before Phase 04 can start.
 
+## Phase 03S — Prologue & Negative Space
+
+**Status:** implemented for author review.
+
+- **Prologue:** preserve the gradual opening, then add a solvable 4×4, change
+  symbols, grow to 9×9, follow print history and symmetry, count completed
+  grids, and compare the unique 17-clue state with two 16-clue completions.
+- **間:** show the reasons for removing candidates, teach both types of single,
+  propagate a placement, and support a complete reversible practice solve.
+- **Exit criteria:** audit fixtures and historical sources, verify the reader
+  locally and on the matching Pages commit, and finish at the 借景 separator.
+
 ## Phase 04 — Sudoku Engine & Technical Infrastructure
 
 **Status:** not started.

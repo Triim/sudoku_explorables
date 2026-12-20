@@ -1,4 +1,6 @@
 import { useRef, useState, type CSSProperties } from 'react'
+import { Prologue } from './reader/Prologue'
+import { NegativeSpace } from './reader/NegativeSpace'
 
 const digits = [1, 2, 3, 4]
 const completed = [1, 2, 3, 4, 3, 4, 1, 2, 2, 1, 4, 3, 4, 3, 2, 1]
@@ -142,21 +144,14 @@ export function App() {
       <div className="opening-copy">
         <h1>Судоку</h1>
         <p>Как выбрать число<br />для пустой клетки</p>
-        <a href="#walk">Начать <span aria-hidden="true">↓</span></a>
+        <a href="#first-title">Начать <span aria-hidden="true">↓</span></a>
       </div>
       <div className="opening-drawing" aria-hidden="true"><i /><i /><span /></div>
     </header>
 
-    <div className="chapter" id="walk"><span lang="ja">間</span></div>
-
     <FirstRow />
     <Crossing />
-
-    <section className="coda prose" aria-labelledby="coda-title">
-      <h2 id="coda-title">Три правила судоку</h2>
-      <p>В обычном судоку девять рядов и девять столбцов, а внутри — девять квадратов по три клетки в ширину и в высоту.</p>
-      <p>В каждом ряду, столбце и квадрате должны быть все числа от 1 до 9, каждое ровно один раз. Некоторые числа уже вписаны. Остальные предстоит найти.</p>
-      <p>Начните с одной пустой клетки. Какие числа уже стоят в её ряду, столбце и квадрате? Если из девяти осталось только одно, его можно вписать.</p>
-    </section>
+    <Prologue />
+    <NegativeSpace />
   </main>
 }
